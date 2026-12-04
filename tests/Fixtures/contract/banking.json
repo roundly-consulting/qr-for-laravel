@@ -1,0 +1,663 @@
+{
+    "ibans": [
+        {
+            "input": "SK9611000000002918599669",
+            "ok": {
+                "electronic": "SK9611000000002918599669",
+                "formatted": "SK96 1100 0000 0029 1859 9669",
+                "country": "SK",
+                "checkDigits": "96",
+                "bban": "11000000002918599669",
+                "eea": true
+            }
+        },
+        {
+            "input": "sk96 1100 0000 0029 1859 9669",
+            "ok": {
+                "electronic": "SK9611000000002918599669",
+                "formatted": "SK96 1100 0000 0029 1859 9669",
+                "country": "SK",
+                "checkDigits": "96",
+                "bban": "11000000002918599669",
+                "eea": true
+            }
+        },
+        {
+            "input": "SK96 1100-0000-0029-1859-9669",
+            "ok": {
+                "electronic": "SK9611000000002918599669",
+                "formatted": "SK96 1100 0000 0029 1859 9669",
+                "country": "SK",
+                "checkDigits": "96",
+                "bban": "11000000002918599669",
+                "eea": true
+            }
+        },
+        {
+            "input": "SK96 11000000002918599669",
+            "ok": {
+                "electronic": "SK9611000000002918599669",
+                "formatted": "SK96 1100 0000 0029 1859 9669",
+                "country": "SK",
+                "checkDigits": "96",
+                "bban": "11000000002918599669",
+                "eea": true
+            }
+        },
+        {
+            "input": "SK9611000000002918599668",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "SK0011000000002918599669",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "SK0111000000002918599669",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "SK9911000000002918599669",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "DE89370400440532013000",
+            "ok": {
+                "electronic": "DE89370400440532013000",
+                "formatted": "DE89 3704 0044 0532 0130 00",
+                "country": "DE",
+                "checkDigits": "89",
+                "bban": "370400440532013000",
+                "eea": true
+            }
+        },
+        {
+            "input": "GB29NWBK60161331926819",
+            "ok": {
+                "electronic": "GB29NWBK60161331926819",
+                "formatted": "GB29 NWBK 6016 1331 9268 19",
+                "country": "GB",
+                "checkDigits": "29",
+                "bban": "NWBK60161331926819",
+                "eea": false
+            }
+        },
+        {
+            "input": "GB29NWBK6016133192681",
+            "error": {
+                "reason": "iban_length",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] has the wrong length for its country.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "XX89370400440532013000",
+            "error": {
+                "reason": "iban_country",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] uses a country code without an IBAN format.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "CH9300762011623852957",
+            "ok": {
+                "electronic": "CH9300762011623852957",
+                "formatted": "CH93 0076 2011 6238 5295 7",
+                "country": "CH",
+                "checkDigits": "93",
+                "bban": "00762011623852957",
+                "eea": false
+            }
+        },
+        {
+            "input": "NO9386011117947",
+            "ok": {
+                "electronic": "NO9386011117947",
+                "formatted": "NO93 8601 1117 947",
+                "country": "NO",
+                "checkDigits": "93",
+                "bban": "86011117947",
+                "eea": true
+            }
+        },
+        {
+            "input": "MT84MALT011000012345MTLCAST001S",
+            "ok": {
+                "electronic": "MT84MALT011000012345MTLCAST001S",
+                "formatted": "MT84 MALT 0110 0001 2345 MTLC AST0 01S",
+                "country": "MT",
+                "checkDigits": "84",
+                "bban": "MALT011000012345MTLCAST001S",
+                "eea": true
+            }
+        },
+        {
+            "input": "BR1800360305000010009795493C1",
+            "ok": {
+                "electronic": "BR1800360305000010009795493C1",
+                "formatted": "BR18 0036 0305 0000 1000 9795 493C 1",
+                "country": "BR",
+                "checkDigits": "18",
+                "bban": "00360305000010009795493C1",
+                "eea": false
+            }
+        },
+        {
+            "input": "LC55HEMM000100010012001200023015",
+            "ok": {
+                "electronic": "LC55HEMM000100010012001200023015",
+                "formatted": "LC55 HEMM 0001 0001 0012 0012 0002 3015",
+                "country": "LC",
+                "checkDigits": "55",
+                "bban": "HEMM000100010012001200023015",
+                "eea": false
+            }
+        },
+        {
+            "input": "RU0204452560040702810412345678901",
+            "ok": {
+                "electronic": "RU0204452560040702810412345678901",
+                "formatted": "RU02 0445 2560 0407 0281 0412 3456 7890 1",
+                "country": "RU",
+                "checkDigits": "02",
+                "bban": "04452560040702810412345678901",
+                "eea": false
+            }
+        },
+        {
+            "input": "FR1420041010050500013M02606",
+            "ok": {
+                "electronic": "FR1420041010050500013M02606",
+                "formatted": "FR14 2004 1010 0505 0001 3M02 606",
+                "country": "FR",
+                "checkDigits": "14",
+                "bban": "20041010050500013M02606",
+                "eea": true
+            }
+        },
+        {
+            "input": "IT60X0542811101000000123456",
+            "ok": {
+                "electronic": "IT60X0542811101000000123456",
+                "formatted": "IT60 X054 2811 1010 0000 0123 456",
+                "country": "IT",
+                "checkDigits": "60",
+                "bban": "X0542811101000000123456",
+                "eea": true
+            }
+        },
+        {
+            "input": "IT60x0542811101000000123456",
+            "ok": {
+                "electronic": "IT60X0542811101000000123456",
+                "formatted": "IT60 X054 2811 1010 0000 0123 456",
+                "country": "IT",
+                "checkDigits": "60",
+                "bban": "X0542811101000000123456",
+                "eea": true
+            }
+        },
+        {
+            "input": "SC18SSCB11010000000000001497USD",
+            "ok": {
+                "electronic": "SC18SSCB11010000000000001497USD",
+                "formatted": "SC18 SSCB 1101 0000 0000 0000 1497 USD",
+                "country": "SC",
+                "checkDigits": "18",
+                "bban": "SSCB11010000000000001497USD",
+                "eea": false
+            }
+        },
+        {
+            "input": "AD1200012030200359100100",
+            "ok": {
+                "electronic": "AD1200012030200359100100",
+                "formatted": "AD12 0001 2030 2003 5910 0100",
+                "country": "AD",
+                "checkDigits": "12",
+                "bban": "00012030200359100100",
+                "eea": false
+            }
+        },
+        {
+            "input": "AX2112345600000785",
+            "error": {
+                "reason": "iban_country",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] uses a country code without an IBAN format.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "FI2112345600000785",
+            "ok": {
+                "electronic": "FI2112345600000785",
+                "formatted": "FI21 1234 5600 0007 85",
+                "country": "FI",
+                "checkDigits": "21",
+                "bban": "12345600000785",
+                "eea": true
+            }
+        },
+        {
+            "input": "",
+            "error": {
+                "reason": "iban_format",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] does not have the structure of an IBAN.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "SK",
+            "error": {
+                "reason": "iban_format",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] does not have the structure of an IBAN.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "SK96",
+            "error": {
+                "reason": "iban_format",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] does not have the structure of an IBAN.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "SK96 1100 0000 0029 1859 966Ž",
+            "error": {
+                "reason": "iban_format",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] does not have the structure of an IBAN.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "DE89 3704 0044 0532 0130 00 ",
+            "ok": {
+                "electronic": "DE89370400440532013000",
+                "formatted": "DE89 3704 0044 0532 0130 00",
+                "country": "DE",
+                "checkDigits": "89",
+                "bban": "370400440532013000",
+                "eea": true
+            }
+        },
+        {
+            "input": "DE89370400440532013000\n",
+            "ok": {
+                "electronic": "DE89370400440532013000",
+                "formatted": "DE89 3704 0044 0532 0130 00",
+                "country": "DE",
+                "checkDigits": "89",
+                "bban": "370400440532013000",
+                "eea": true
+            }
+        },
+        {
+            "input": "NL91ABNA0417164300",
+            "ok": {
+                "electronic": "NL91ABNA0417164300",
+                "formatted": "NL91 ABNA 0417 1643 00",
+                "country": "NL",
+                "checkDigits": "91",
+                "bban": "ABNA0417164300",
+                "eea": true
+            }
+        },
+        {
+            "input": "NL91ABNA041716430A",
+            "error": {
+                "reason": "iban_format",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] does not have the structure of an IBAN.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "input": "XK051212012345678906",
+            "ok": {
+                "electronic": "XK051212012345678906",
+                "formatted": "XK05 1212 0123 4567 8906",
+                "country": "XK",
+                "checkDigits": "05",
+                "bban": "1212012345678906",
+                "eea": false
+            }
+        }
+    ],
+    "bics": [
+        {
+            "input": "TATRSKBX",
+            "ok": {
+                "value": "TATRSKBX",
+                "institution": "TATR",
+                "country": "SK",
+                "location": "BX",
+                "branch": null,
+                "test": false
+            }
+        },
+        {
+            "input": "tatr sk bx",
+            "ok": {
+                "value": "TATRSKBX",
+                "institution": "TATR",
+                "country": "SK",
+                "location": "BX",
+                "branch": null,
+                "test": false
+            }
+        },
+        {
+            "input": "TATRSKBXXXX",
+            "ok": {
+                "value": "TATRSKBXXXX",
+                "institution": "TATR",
+                "country": "SK",
+                "location": "BX",
+                "branch": "XXX",
+                "test": false
+            }
+        },
+        {
+            "input": "TATRSKB",
+            "error": {
+                "reason": "bic_format",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] is not an ISO 9362 BIC (8 or 11 characters).",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "input": "TATRXXBX",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "input": "TATRSK10",
+            "ok": {
+                "value": "TATRSK10",
+                "institution": "TATR",
+                "country": "SK",
+                "location": "10",
+                "branch": null,
+                "test": true
+            }
+        },
+        {
+            "input": "TATRSKBX12",
+            "error": {
+                "reason": "bic_format",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] is not an ISO 9362 BIC (8 or 11 characters).",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "input": "DEUTDEFF500",
+            "ok": {
+                "value": "DEUTDEFF500",
+                "institution": "DEUT",
+                "country": "DE",
+                "location": "FF",
+                "branch": "500",
+                "test": false
+            }
+        },
+        {
+            "input": "UBSWCHZH80A",
+            "ok": {
+                "value": "UBSWCHZH80A",
+                "institution": "UBSW",
+                "country": "CH",
+                "location": "ZH",
+                "branch": "80A",
+                "test": false
+            }
+        },
+        {
+            "input": "1ATRSKBX",
+            "error": {
+                "reason": "bic_format",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] is not an ISO 9362 BIC (8 or 11 characters).",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "input": "TATRSKBX1A2",
+            "ok": {
+                "value": "TATRSKBX1A2",
+                "institution": "TATR",
+                "country": "SK",
+                "location": "BX",
+                "branch": "1A2",
+                "test": false
+            }
+        },
+        {
+            "input": "",
+            "error": {
+                "reason": "bic_format",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] is not an ISO 9362 BIC (8 or 11 characters).",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "input": "TATR\tSKBX",
+            "ok": {
+                "value": "TATRSKBX",
+                "institution": "TATR",
+                "country": "SK",
+                "location": "BX",
+                "branch": null,
+                "test": false
+            }
+        },
+        {
+            "input": "TATRSKBXX",
+            "error": {
+                "reason": "bic_format",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] is not an ISO 9362 BIC (8 or 11 characters).",
+                "payloadType": "BIC"
+            }
+        }
+    ],
+    "references": [
+        {
+            "input": "RF18539007547034",
+            "ok": {
+                "electronic": "RF18539007547034",
+                "formatted": "RF18 5390 0754 7034"
+            }
+        },
+        {
+            "input": "rf18 5390 0754 7034",
+            "ok": {
+                "electronic": "RF18539007547034",
+                "formatted": "RF18 5390 0754 7034"
+            }
+        },
+        {
+            "input": "RF18539007547035",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "RF00539007547034",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "RF01",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "RF",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "RF18",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "RF181111111111111111111111",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "RF71A",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "RF7A",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "XX18539007547034",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "RF99ABCDEFGHIJKLMNOPQRSTU",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        }
+    ],
+    "generated": [
+        {
+            "input": "539007547034",
+            "ok": {
+                "electronic": "RF18539007547034"
+            }
+        },
+        {
+            "input": "a1",
+            "ok": {
+                "electronic": "RF90A1"
+            }
+        },
+        {
+            "input": "1",
+            "ok": {
+                "electronic": "RF741"
+            }
+        },
+        {
+            "input": "ZZZZZZZZZZZZZZZZZZZZZ",
+            "ok": {
+                "electronic": "RF09ZZZZZZZZZZZZZZZZZZZZZ"
+            }
+        },
+        {
+            "input": "ZZZZZZZZZZZZZZZZZZZZZZ",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": "ab-c",
+            "error": {
+                "reason": "creditor_reference_format",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "input": " 12 34 ",
+            "ok": {
+                "electronic": "RF541234"
+            }
+        }
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "cases": [
+        {
+            "input": "Príspevok na kávu",
+            "deburred": "Prispevok na kavu"
+        },
+        {
+            "input": "Ďakujeme ŽĽŤČŠ",
+            "deburred": "Dakujeme ZLTCS"
+        },
+        {
+            "input": "ß straße",
+            "deburred": "ss strasse"
+        },
+        {
+            "input": "Æsir Øresund Åland",
+            "deburred": "AEsir Oresund Aland"
+        },
+        {
+            "input": "李明 商店",
+            "deburred": ""
+        },
+        {
+            "input": "  spaces\\t\\ttabs\\r\\nnewlines  ",
+            "deburred": "spaces\\t\\ttabs\\r\\nnewlines"
+        },
+        {
+            "input": "Názov",
+            "deburred": "Nazov"
+        },
+        {
+            "input": "Ελένη",
+            "deburred": "Eleni"
+        },
+        {
+            "input": "Иван Петров",
+            "deburred": "Ivan Petrov"
+        },
+        {
+            "input": "€ 100 – “quoted” — ‘single’",
+            "deburred": "EUR 100 - \"quoted\" - 'single'"
+        },
+        {
+            "input": "🙂 emoji",
+            "deburred": "emoji"
+        },
+        {
+            "input": "Ŀ ŀ Ŋ ŋ",
+            "deburred": "L l N n"
+        },
+        {
+            "input": "plain ascii",
+            "deburred": "plain ascii"
+        },
+        {
+            "input": "Ỳ ỳ ǅ ǈ",
+            "deburred": "Y y  Lj"
+        },
+        {
+            "input": " nbsp ",
+            "deburred": "nbsp"
+        },
+        {
+            "input": "漢字テスト",
+            "deburred": ""
+        },
+        {
+            "input": "Ⅻ ½ ²",
+            "deburred": "2"
+        },
+        {
+            "input": "",
+            "deburred": ""
+        }
+    ]
+}

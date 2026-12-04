@@ -1,0 +1,3404 @@
+{
+    "cases": [
+        {
+            "name": "text plain",
+            "qr": "48656c6c6f20776f726c64",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code containing text",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 11,
+                        "bitLength": 100
+                    }
+                ],
+                "dataBits": 100,
+                "capacityBits": 104,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1054,
+                    1122,
+                    1038,
+                    1107,
+                    1159,
+                    1203,
+                    1285,
+                    1168
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "text empty",
+            "qr": "",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code containing text",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "H",
+                "mask": 6,
+                "segments": [],
+                "dataBits": 0,
+                "capacityBits": 72,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1111,
+                    1163,
+                    1116,
+                    1122,
+                    1216,
+                    1224,
+                    1104,
+                    1146
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "text otpauth",
+            "qr": "6f7470617574683a2f2f746f74702f413a623f7365637265743d4a425357593344504548504b33505850",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 26,
+                        "bitLength": 220
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    }
+                ],
+                "dataBits": 321,
+                "capacityBits": 352,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1377,
+                    1418,
+                    1262,
+                    1443,
+                    1404,
+                    1393,
+                    1349,
+                    1462
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "text otpauth bom",
+            "qr": "efbbbfc2a020094f5450415554482d4d4947524154494f4e3a2f2f6f66666c696e653f646174613d78",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 4,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 7,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 20,
+                        "bitLength": 123
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 14,
+                        "bitLength": 124
+                    }
+                ],
+                "dataBits": 327,
+                "capacityBits": 352,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1393,
+                    1351,
+                    1362,
+                    1438,
+                    1323,
+                    1468,
+                    1524,
+                    1373
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "text wifi",
+            "qr": "e28083576946693a543a5750413b533a783b503a31323334353637383b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "Q",
+                "mask": 3,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 20,
+                        "bitLength": 172
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 8,
+                        "bitLength": 41
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 2,
+                        "bitLength": 28
+                    }
+                ],
+                "dataBits": 253,
+                "capacityBits": 272,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1316,
+                    1564,
+                    1319,
+                    1257,
+                    1457,
+                    1463,
+                    1482,
+                    1378
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "text wifi nul",
+            "qr": "00e2808b776966693a78",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 10,
+                        "bitLength": 92
+                    }
+                ],
+                "dataBits": 104,
+                "capacityBits": 104,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1152,
+                    1174,
+                    1111,
+                    1185,
+                    1153,
+                    1211,
+                    1087,
+                    1152
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "text not secret",
+            "qr": "736565206f7470617574683a2f2f78",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code containing text",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "Q",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 15,
+                        "bitLength": 132
+                    }
+                ],
+                "dataBits": 132,
+                "capacityBits": 176,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1269,
+                    1259,
+                    1265,
+                    1193,
+                    1186,
+                    1226,
+                    1143,
+                    1226
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "text binary",
+            "qr": "fffe6f7470617574683a",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code containing text",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 3,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 10,
+                        "bitLength": 92
+                    }
+                ],
+                "dataBits": 92,
+                "capacityBits": 104,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1159,
+                    1089,
+                    1143,
+                    1030,
+                    1233,
+                    1322,
+                    1164,
+                    1161
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "text mongolian space",
+            "qr": "e1a08e776966693a78",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 0,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 9,
+                        "bitLength": 84
+                    }
+                ],
+                "dataBits": 96,
+                "capacityBits": 104,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1011,
+                    1164,
+                    1187,
+                    1383,
+                    1045,
+                    1156,
+                    1148,
+                    1200
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "text next line",
+            "qr": "c285776966693a78",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 8,
+                        "bitLength": 76
+                    }
+                ],
+                "dataBits": 88,
+                "capacityBits": 104,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1018,
+                    1152,
+                    1207,
+                    1178,
+                    1167,
+                    1260,
+                    1010,
+                    1132
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "text zero width joiner",
+            "qr": "e2808d776966693a78",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code containing text",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 7,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 9,
+                        "bitLength": 84
+                    }
+                ],
+                "dataBits": 96,
+                "capacityBits": 104,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1047,
+                    1124,
+                    1217,
+                    1224,
+                    1102,
+                    1351,
+                    1193,
+                    1027
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "url https",
+            "qr": "68747470733a2f2f6578616d706c652e636f6d2f706174683f713d312366",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to example.com",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "Q",
+                "mask": 3,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 30,
+                        "bitLength": 252
+                    }
+                ],
+                "dataBits": 252,
+                "capacityBits": 272,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1419,
+                    1476,
+                    1395,
+                    1302,
+                    1373,
+                    1493,
+                    1454,
+                    1311
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "url user port",
+            "qr": "687474703a2f2f757365723a7061407373404578616d706c652e434f4d3a383038302f78",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to Example.COM",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 3,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 36,
+                        "bitLength": 300
+                    }
+                ],
+                "dataBits": 300,
+                "capacityBits": 352,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1332,
+                    1354,
+                    1347,
+                    1249,
+                    1418,
+                    1481,
+                    1299,
+                    1357
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url ipv6",
+            "qr": "68747470733a2f2f5b323030313a6462383a3a315d3a3434332f",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to [2001:db8::1]",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 26,
+                        "bitLength": 220
+                    }
+                ],
+                "dataBits": 220,
+                "capacityBits": 224,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1329,
+                    1271,
+                    1268,
+                    1274,
+                    1326,
+                    1267,
+                    1221,
+                    1340
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url idn",
+            "qr": "68747470733a2f2f6bc3b66c6e2e64652f73747261c39f65",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to köln.de",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 5,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 24,
+                        "bitLength": 204
+                    }
+                ],
+                "dataBits": 216,
+                "capacityBits": 224,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1274,
+                    1207,
+                    1175,
+                    1223,
+                    1278,
+                    1143,
+                    1309,
+                    1202
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url mailto allowed",
+            "qr": "6d61696c746f3a6140622e636f",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to mailto",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "M",
+                "mask": 0,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 13,
+                        "bitLength": 116
+                    }
+                ],
+                "dataBits": 116,
+                "capacityBits": 128,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1054,
+                    1279,
+                    1103,
+                    1068,
+                    1150,
+                    1241,
+                    1064,
+                    1133
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url otpauth allowed",
+            "qr": "6f7470617574683a2f2f746f74702f413a623f7365637265743d4a425357593344504548504b33505850",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 26,
+                        "bitLength": 220
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    }
+                ],
+                "dataBits": 321,
+                "capacityBits": 352,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1377,
+                    1418,
+                    1262,
+                    1443,
+                    1404,
+                    1393,
+                    1349,
+                    1462
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url wifi allowed",
+            "qr": "574946493a543a5750413b533a783b503a793b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "Q",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 10,
+                        "bitLength": 92
+                    }
+                ],
+                "dataBits": 160,
+                "capacityBits": 176,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1259,
+                    1207,
+                    1256,
+                    1381,
+                    1380,
+                    1425,
+                    1184,
+                    1372
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "url javascript",
+            "error": {
+                "reason": "unsupported_scheme",
+                "field": "url",
+                "message": "Invalid Url payload: [url] uses a scheme that is not allowed.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url javascript allowed",
+            "qr": "4a6176615363726970743a616c657274283129",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to javascript",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "Q",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 19,
+                        "bitLength": 164
+                    }
+                ],
+                "dataBits": 164,
+                "capacityBits": 176,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1233,
+                    1284,
+                    1333,
+                    1339,
+                    1372,
+                    1332,
+                    1230,
+                    1300
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "url empty",
+            "error": {
+                "reason": "required",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is required.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url too long",
+            "error": {
+                "reason": "too_long",
+                "field": "url",
+                "message": "Invalid Url payload: [url] exceeds the maximum length of 4096.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url max length",
+            "qr": "68747470733a2f2f6578616d706c652e636f6d2f6161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to example.com",
+            "error": {
+                "reason": "data_too_long",
+                "field": null,
+                "message": "The data needs 32788 bits but versions 1-40 at error correction M hold at most 18672 bits."
+            }
+        },
+        {
+            "name": "url space",
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url backslash",
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url backslash custom",
+            "qr": "666f6f3a2f2f615c6240632f",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to c",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 12,
+                        "bitLength": 108
+                    }
+                ],
+                "dataBits": 108,
+                "capacityBits": 128,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1058,
+                    1233,
+                    1030,
+                    1377,
+                    1102,
+                    1095,
+                    1060,
+                    1210
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url no host",
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url relative",
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url no scheme",
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url bad port",
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url port letters",
+            "qr": "68747470733a2f2f6578616d706c652e636f6d3a38612f",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to example.com",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 23,
+                        "bitLength": 196
+                    }
+                ],
+                "dataBits": 196,
+                "capacityBits": 224,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1231,
+                    1143,
+                    1127,
+                    1290,
+                    1190,
+                    1299,
+                    1182,
+                    1434
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url only scheme",
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "name": "url ftp",
+            "qr": "6674703a2f2f66696c65732e6578616d706c652e636f6d2f61",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to files.example.com",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 25,
+                        "bitLength": 212
+                    }
+                ],
+                "dataBits": 212,
+                "capacityBits": 224,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1323,
+                    1377,
+                    1129,
+                    1187,
+                    1166,
+                    1354,
+                    1237,
+                    1256
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url custom no host",
+            "qr": "74656c3a2b343231393030",
+            "sensitivity": "public",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "optimal",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code linking to tel",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 4,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 5,
+                        "bitLength": 52
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 6,
+                        "bitLength": 34
+                    }
+                ],
+                "dataBits": 86,
+                "capacityBits": 104,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1137,
+                    1254,
+                    1234,
+                    1124,
+                    1121,
+                    1264,
+                    1210,
+                    1143
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "email plain",
+            "qr": "6d61696c746f3a6a616e61406578616d706c652e636f6d",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to write an e-mail",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 23,
+                        "bitLength": 196
+                    }
+                ],
+                "dataBits": 196,
+                "capacityBits": 224,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1205,
+                    1272,
+                    1125,
+                    1346,
+                    1276,
+                    1451,
+                    1431,
+                    1432
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "email subject body",
+            "qr": "6d61696c746f3a6a616e61406578616d706c652e636f6d3f7375626a6563743d48656c6c6f25323025323625323077656c636f6d6526626f64793d4c696e65253230312530412543352542446c752543352541356f752543342538446b254333254244",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to write an e-mail",
+            "ok": {
+                "version": 6,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 63,
+                        "bitLength": 516
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 13,
+                        "bitLength": 85
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 17,
+                        "bitLength": 148
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 6,
+                        "bitLength": 46
+                    }
+                ],
+                "dataBits": 795,
+                "capacityBits": 864,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1970,
+                    2189,
+                    1873,
+                    1892,
+                    2070,
+                    2088,
+                    2065,
+                    1943
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "email empty subject",
+            "qr": "6d61696c746f3a6a616e61406578616d706c652e636f6d",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to write an e-mail",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 23,
+                        "bitLength": 196
+                    }
+                ],
+                "dataBits": 196,
+                "capacityBits": 224,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1205,
+                    1272,
+                    1125,
+                    1346,
+                    1276,
+                    1451,
+                    1431,
+                    1432
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "email special local",
+            "qr": "6d61696c746f3a782533466263632533446576696c2532367925334431406578616d706c652e636f6d",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to write an e-mail",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 41,
+                        "bitLength": 340
+                    }
+                ],
+                "dataBits": 340,
+                "capacityBits": 352,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1414,
+                    1399,
+                    1297,
+                    1359,
+                    1634,
+                    1337,
+                    1361,
+                    1455
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "email quoted comma",
+            "qr": "6d61696c746f3a2532327825324361406576696c2e636f6d253243253232406578616d706c652e636f6d",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to write an e-mail",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 5,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 42,
+                        "bitLength": 348
+                    }
+                ],
+                "dataBits": 348,
+                "capacityBits": 352,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1448,
+                    1344,
+                    1305,
+                    1469,
+                    1550,
+                    1294,
+                    1317,
+                    1568
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "email unicode",
+            "qr": "6d61696c746f3a6a2543332541316e61406578616d706c652e736b",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to write an e-mail",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "Q",
+                "mask": 0,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 27,
+                        "bitLength": 228
+                    }
+                ],
+                "dataBits": 228,
+                "capacityBits": 272,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1367,
+                    1441,
+                    1382,
+                    1369,
+                    1445,
+                    1370,
+                    1476,
+                    1438
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "email invalid",
+            "error": {
+                "reason": "invalid_format",
+                "field": "to",
+                "message": "Invalid Email payload: [to] is not in a valid format.",
+                "payloadType": "Email"
+            }
+        },
+        {
+            "name": "email empty",
+            "error": {
+                "reason": "required",
+                "field": "to",
+                "message": "Invalid Email payload: [to] is required.",
+                "payloadType": "Email"
+            }
+        },
+        {
+            "name": "phone",
+            "qr": "74656c3a2b34323139303031323334353637383930",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to call a phone number",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "M",
+                "mask": 4,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 5,
+                        "bitLength": 52
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 16,
+                        "bitLength": 68
+                    }
+                ],
+                "dataBits": 120,
+                "capacityBits": 128,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1103,
+                    1266,
+                    1091,
+                    1146,
+                    1010,
+                    1126,
+                    1172,
+                    1262
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "phone nbsp",
+            "qr": "74656c3a2b343231393030313233",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to call a phone number",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 3,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 5,
+                        "bitLength": 52
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 9,
+                        "bitLength": 44
+                    }
+                ],
+                "dataBits": 96,
+                "capacityBits": 104,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1025,
+                    1080,
+                    1198,
+                    983,
+                    1150,
+                    1342,
+                    1086,
+                    1104
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "phone short",
+            "error": {
+                "reason": "invalid_format",
+                "field": "number",
+                "message": "Invalid Phone payload: [number] is not in a valid format.",
+                "payloadType": "Phone"
+            }
+        },
+        {
+            "name": "phone letters",
+            "error": {
+                "reason": "invalid_format",
+                "field": "number",
+                "message": "Invalid Phone payload: [number] is not in a valid format.",
+                "payloadType": "Phone"
+            }
+        },
+        {
+            "name": "phone empty",
+            "error": {
+                "reason": "required",
+                "field": "number",
+                "message": "Invalid Phone payload: [number] is required.",
+                "payloadType": "Phone"
+            }
+        },
+        {
+            "name": "sms smsto",
+            "qr": "534d53544f3a2b3432313930303132333435363a48693a207468657265",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to send a text message",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 3,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 7,
+                        "bitLength": 52
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 12,
+                        "bitLength": 54
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 10,
+                        "bitLength": 92
+                    }
+                ],
+                "dataBits": 198,
+                "capacityBits": 224,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1269,
+                    1322,
+                    1211,
+                    1163,
+                    1390,
+                    1231,
+                    1251,
+                    1209
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "sms uri",
+            "qr": "736d733a2b3432313930303132333435363f626f64793d41686f6a2532302532362532302543342538446175253346",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to send a text message",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 5,
+                        "bitLength": 52
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 12,
+                        "bitLength": 54
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 10,
+                        "bitLength": 92
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 15,
+                        "bitLength": 96
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 5,
+                        "bitLength": 52
+                    }
+                ],
+                "dataBits": 346,
+                "capacityBits": 352,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1315,
+                    1394,
+                    1254,
+                    1456,
+                    1525,
+                    1350,
+                    1441,
+                    1333
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "sms no message",
+            "qr": "534d53544f3a30393030313233343536",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to send a text message",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 0,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 6,
+                        "bitLength": 46
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 10,
+                        "bitLength": 48
+                    }
+                ],
+                "dataBits": 94,
+                "capacityBits": 104,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1078,
+                    1197,
+                    1279,
+                    1190,
+                    1099,
+                    1310,
+                    1176,
+                    1169
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "sms uri no message",
+            "qr": "736d733a30393030313233343536",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to send a text message",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 4,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 4,
+                        "bitLength": 44
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 10,
+                        "bitLength": 48
+                    }
+                ],
+                "dataBits": 92,
+                "capacityBits": 104,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1221,
+                    1267,
+                    1146,
+                    1192,
+                    1091,
+                    1165,
+                    1115,
+                    1125
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "wifi wpa",
+            "qr": "574946493a543a5750413b533a486f6d653b503a7365637265742d706173733b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "Q",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 23,
+                        "bitLength": 196
+                    }
+                ],
+                "dataBits": 264,
+                "capacityBits": 272,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1288,
+                    1468,
+                    1320,
+                    1357,
+                    1514,
+                    1346,
+                    1254,
+                    1491
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "wifi escaped",
+            "qr": "574946493a543a5750413b533a4d795c3b4e65745c2c5c22785c225c3a5c5c3b503a70615c3b73735c3a775c226f5c2c72645c5c3b483a747275653b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 4,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 51,
+                        "bitLength": 420
+                    }
+                ],
+                "dataBits": 488,
+                "capacityBits": 512,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1536,
+                    1732,
+                    1422,
+                    1611,
+                    1515,
+                    1548,
+                    1524,
+                    1598
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "wifi hex looking",
+            "qr": "574946493a543a5750413b533a2243414645223b503a2264656164626565663132223b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 5,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 26,
+                        "bitLength": 220
+                    }
+                ],
+                "dataBits": 288,
+                "capacityBits": 352,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1520,
+                    1633,
+                    1424,
+                    1437,
+                    1491,
+                    1382,
+                    1384,
+                    1639
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "wifi wep",
+            "qr": "574946493a543a5745503b533a4f6c643b503a22616263223b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 16,
+                        "bitLength": 140
+                    }
+                ],
+                "dataBits": 208,
+                "capacityBits": 224,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1156,
+                    1334,
+                    1187,
+                    1184,
+                    1194,
+                    1366,
+                    1139,
+                    1265
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "wifi sae",
+            "qr": "574946493a543a5341453b533a4e65773b503a783b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "Q",
+                "mask": 0,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 12,
+                        "bitLength": 108
+                    }
+                ],
+                "dataBits": 176,
+                "capacityBits": 176,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1177,
+                    1376,
+                    1256,
+                    1222,
+                    1370,
+                    1338,
+                    1288,
+                    1325
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "wifi open",
+            "qr": "574946493a543a6e6f706173733b533a2243616665223b483a747275653b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "Q",
+                "mask": 0,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 7,
+                        "bitLength": 52
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 24,
+                        "bitLength": 204
+                    }
+                ],
+                "dataBits": 256,
+                "capacityBits": 272,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1382,
+                    1444,
+                    1443,
+                    1386,
+                    1496,
+                    1393,
+                    1395,
+                    1404
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "wifi open with password",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "password",
+                "message": "Invalid Wifi payload: [password] cannot be combined with [security].",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "wifi no password",
+            "error": {
+                "reason": "required",
+                "field": "password",
+                "message": "Invalid Wifi payload: [password] is required.",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "wifi short",
+            "error": {
+                "reason": "too_short",
+                "field": "password",
+                "message": "Invalid Wifi payload: [password] is shorter than the minimum length of 8.",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "wifi long",
+            "error": {
+                "reason": "too_long",
+                "field": "password",
+                "message": "Invalid Wifi payload: [password] exceeds the maximum length of 63.",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "wifi multibyte",
+            "qr": "574946493a543a5750413b533a486f6d653b503ac5bec5bec5bec5be3b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "Q",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 20,
+                        "bitLength": 172
+                    }
+                ],
+                "dataBits": 252,
+                "capacityBits": 272,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1436,
+                    1431,
+                    1305,
+                    1432,
+                    1414,
+                    1445,
+                    1537,
+                    1379
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "wifi ssid long",
+            "error": {
+                "reason": "too_long",
+                "field": "ssid",
+                "message": "Invalid Wifi payload: [ssid] exceeds the maximum length of 32.",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "wifi ssid empty",
+            "error": {
+                "reason": "required",
+                "field": "ssid",
+                "message": "Invalid Wifi payload: [ssid] is required.",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "wifi hex wpa",
+            "qr": "574946493a543a5750413b533a486f6d653b503a614261426142614261426142614261426142614261426142614261426142614261426142614261426142614261426142614261426142614261426142614261423b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 5,
+                "errorCorrection": "M",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 76,
+                        "bitLength": 620
+                    }
+                ],
+                "dataBits": 688,
+                "capacityBits": 688,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1688,
+                    1660,
+                    1697,
+                    1903,
+                    1852,
+                    1639,
+                    1632,
+                    1687
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "wifi hex wep",
+            "qr": "574946493a543a5745503b533a4f6c643b503a303132333435363738393b483a747275653b3b",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code to join a Wi-Fi network",
+            "ok": {
+                "version": 3,
+                "errorCorrection": "M",
+                "mask": 5,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 9,
+                        "bitLength": 84
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 10,
+                        "bitLength": 48
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 9,
+                        "bitLength": 84
+                    }
+                ],
+                "dataBits": 284,
+                "capacityBits": 352,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1419,
+                    1456,
+                    1333,
+                    1381,
+                    1428,
+                    1278,
+                    1539,
+                    1456
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "wifi hex bad length",
+            "error": {
+                "reason": "invalid_format",
+                "field": "password",
+                "message": "Invalid Wifi payload: [password] is not in a valid format.",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "wifi hex not hex",
+            "error": {
+                "reason": "invalid_format",
+                "field": "password",
+                "message": "Invalid Wifi payload: [password] is not in a valid format.",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "wifi hex sae",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "hexKey",
+                "message": "Invalid Wifi payload: [hexKey] cannot be combined with [security].",
+                "payloadType": "Wifi"
+            }
+        },
+        {
+            "name": "vcard minimal",
+            "qr": "424547494e3a56434152440d0a56455253494f4e3a332e300d0a4e3a3b4a616e61204e6f76c3a16b6f76c3a13b3b3b0d0a464e3a4a616e61204e6f76c3a16b6f76c3a10d0a454e443a5643415244",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "byte",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code with contact details",
+            "ok": {
+                "version": 5,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 78,
+                        "bitLength": 636
+                    }
+                ],
+                "dataBits": 648,
+                "capacityBits": 688,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    1840,
+                    1845,
+                    1473,
+                    1759,
+                    1792,
+                    1556,
+                    1739,
+                    1626
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "vcard full",
+            "qr": "424547494e3a56434152440d0a56455253494f4e3a332e300d0a4e3a4e6f76c3a16b6f76c3a13b4a616e613b3b496e672e3b5068442e0d0a464e3a4a616e61204e6f76c3a16b6f76c3a15c2c205068442e0d0a4f52473a526f756e646c795c3b20732e722e6f2e0d0a5449544c453a43544f5c5c466f756e6465720d0a54454c3a2b3432313930303132333435360d0a54454c3a303231323334350d0a454d41494c3a6a616e61406578616d706c652e636f6d0d0a454d41494c3a6a406578616d706c652e736b0d0a55524c3a68747470733a2f2f6578616d706c652e636f6d2f6125323062253746253039630d0a4144523a3b3b486c61766ec3a120315c6e4b6fc5a16963653b3b3b3b0d0a4e4f54453a4c696e655c6e6e6f74655c2c20776974685c3b2073747566660d0a454e443a5643415244",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": "byte",
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code with contact details",
+            "ok": {
+                "version": 13,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 310,
+                        "bitLength": 2500
+                    }
+                ],
+                "dataBits": 2512,
+                "capacityBits": 2672,
+                "eciDesignator": 26,
+                "maskPenalties": [
+                    4129,
+                    4375,
+                    3794,
+                    3875,
+                    3873,
+                    4278,
+                    3987,
+                    4294
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "vcard blank name",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid VCard payload: [name] is required.",
+                "payloadType": "VCard"
+            }
+        },
+        {
+            "name": "vcard long name",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid VCard payload: [name] exceeds the maximum length of 255.",
+                "payloadType": "VCard"
+            }
+        },
+        {
+            "name": "vcard long part",
+            "error": {
+                "reason": "too_long",
+                "field": "givenName",
+                "message": "Invalid VCard payload: [givenName] exceeds the maximum length of 255.",
+                "payloadType": "VCard"
+            }
+        },
+        {
+            "name": "vcard bad email",
+            "error": {
+                "reason": "invalid_format",
+                "field": "emails",
+                "message": "Invalid VCard payload: [emails] is not in a valid format.",
+                "payloadType": "VCard"
+            }
+        },
+        {
+            "name": "vcard bad phone",
+            "error": {
+                "reason": "invalid_format",
+                "field": "phones",
+                "message": "Invalid VCard payload: [phones] is not in a valid format.",
+                "payloadType": "VCard"
+            }
+        },
+        {
+            "name": "geo",
+            "qr": "67656f3a34382e313438353936352c31372e31303737343738",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code with a map location",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "M",
+                "mask": 4,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 7,
+                        "bitLength": 68
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 7,
+                        "bitLength": 38
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 4,
+                        "bitLength": 44
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 7,
+                        "bitLength": 38
+                    }
+                ],
+                "dataBits": 188,
+                "capacityBits": 224,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1200,
+                    1212,
+                    1255,
+                    1451,
+                    1180,
+                    1471,
+                    1379,
+                    1309
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "geo rounding",
+            "qr": "67656f3a302c3137392e39393939393939",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code with a map location",
+            "ok": {
+                "version": 2,
+                "errorCorrection": "Q",
+                "mask": 7,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 10,
+                        "bitLength": 92
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 7,
+                        "bitLength": 38
+                    }
+                ],
+                "dataBits": 130,
+                "capacityBits": 176,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1169,
+                    1281,
+                    1257,
+                    1263,
+                    1229,
+                    1421,
+                    1234,
+                    1110
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "geo integers",
+            "qr": "67656f3a39302c2d313830",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code with a map location",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "Q",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 11,
+                        "bitLength": 100
+                    }
+                ],
+                "dataBits": 100,
+                "capacityBits": 104,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1198,
+                    1228,
+                    1067,
+                    1207,
+                    1123,
+                    1272,
+                    1085,
+                    1156
+                ],
+                "errorCorrectionBoosted": true
+            }
+        },
+        {
+            "name": "geo negative zero",
+            "qr": "67656f3a302c302e31323334353638",
+            "sensitivity": "personal",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": []
+            },
+            "description": "QR code with a map location",
+            "ok": {
+                "version": 1,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 8,
+                        "bitLength": 76
+                    },
+                    {
+                        "mode": "numeric",
+                        "characterCount": 7,
+                        "bitLength": 38
+                    }
+                ],
+                "dataBits": 114,
+                "capacityBits": 128,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1109,
+                    1189,
+                    1060,
+                    1124,
+                    1061,
+                    1161,
+                    1206,
+                    1313
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "geo out of range",
+            "error": {
+                "reason": "out_of_range",
+                "field": "latitude",
+                "message": "Invalid Geo payload: [latitude] is out of range.",
+                "payloadType": "Geo"
+            }
+        },
+        {
+            "name": "geo nan",
+            "error": {
+                "reason": "out_of_range",
+                "field": "longitude",
+                "message": "Invalid Geo payload: [longitude] is out of range.",
+                "payloadType": "Geo"
+            }
+        },
+        {
+            "name": "geo infinite",
+            "error": {
+                "reason": "out_of_range",
+                "field": "latitude",
+                "message": "Invalid Geo payload: [latitude] is out of range.",
+                "payloadType": "Geo"
+            }
+        },
+        {
+            "name": "otpauth uri",
+            "qr": "6f7470617574683a2f2f746f74702f41636d653a6a616e65406578616d706c652e636f6d3f7365637265743d4a425357593344504548504b33505850266973737565723d41636d65",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 5,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 44,
+                        "bitLength": 364
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 12,
+                        "bitLength": 108
+                    }
+                ],
+                "dataBits": 573,
+                "capacityBits": 688,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1656,
+                    1642,
+                    1625,
+                    1714,
+                    1826,
+                    1709,
+                    1865,
+                    1912
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth uri encoded colon",
+            "qr": "6f7470617574683a2f2f746f74702f41636d6525334125323041646d696e3a757365723f7365637265743d4a425357593344504548504b33505850",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 4,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 43,
+                        "bitLength": 356
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    }
+                ],
+                "dataBits": 457,
+                "capacityBits": 512,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1584,
+                    1636,
+                    1349,
+                    1537,
+                    1519,
+                    1559,
+                    1627,
+                    1494
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth uri percent colon",
+            "qr": "6f7470617574683a2f2f544f54502f41636d65253361757365723f7365637265743d4a425357593344504548504b33505850",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 4,
+                "errorCorrection": "M",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 34,
+                        "bitLength": 284
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    }
+                ],
+                "dataBits": 385,
+                "capacityBits": 512,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1678,
+                    1525,
+                    1473,
+                    1553,
+                    1698,
+                    1613,
+                    1427,
+                    1616
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth uri no issuer",
+            "qr": "6f7470617574683a2f2f746f74702f757365723f7365637265743d4a425357593344504548504b33505850264953535545523d5175657279",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 4,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 27,
+                        "bitLength": 228
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 13,
+                        "bitLength": 116
+                    }
+                ],
+                "dataBits": 445,
+                "capacityBits": 512,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1652,
+                    1612,
+                    1430,
+                    1669,
+                    1482,
+                    1493,
+                    1453,
+                    1821
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth uri hotp",
+            "qr": "6f7470617574683a2f2f686f74702f783a793f7365637265743d4a425357593344504548504b3350585026636f756e7465723d30",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 4,
+                "errorCorrection": "M",
+                "mask": 5,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 26,
+                        "bitLength": 220
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 10,
+                        "bitLength": 92
+                    }
+                ],
+                "dataBits": 413,
+                "capacityBits": 512,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1509,
+                    1558,
+                    1632,
+                    1631,
+                    1492,
+                    1470,
+                    1626,
+                    1623
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth uri hotp no counter",
+            "error": {
+                "reason": "required",
+                "field": "counter",
+                "message": "Invalid Otpauth payload: [counter] is required.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri bad type",
+            "error": {
+                "reason": "invalid_format",
+                "field": "type",
+                "message": "Invalid Otpauth payload: [type] is not in a valid format.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri no secret",
+            "error": {
+                "reason": "required",
+                "field": "secret",
+                "message": "Invalid Otpauth payload: [secret] is required.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri bad secret",
+            "error": {
+                "reason": "invalid_format",
+                "field": "secret",
+                "message": "Invalid Otpauth payload: [secret] is not in a valid format.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri no account",
+            "error": {
+                "reason": "required",
+                "field": "account",
+                "message": "Invalid Otpauth payload: [account] is required.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri bad algorithm",
+            "error": {
+                "reason": "invalid_format",
+                "field": "algorithm",
+                "message": "Invalid Otpauth payload: [algorithm] is not in a valid format.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri sha512",
+            "qr": "6f7470617574683a2f2f746f74702f783a793f7365637265743d4a425357593344504548504b3350585026616c676f726974686d3d534841353132266469676974733d3826706572696f643d3630",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 5,
+                "errorCorrection": "M",
+                "mask": 2,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 26,
+                        "bitLength": 220
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 36,
+                        "bitLength": 300
+                    }
+                ],
+                "dataBits": 621,
+                "capacityBits": 688,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1689,
+                    1806,
+                    1599,
+                    1676,
+                    1823,
+                    1772,
+                    1724,
+                    1701
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth uri digits",
+            "error": {
+                "reason": "out_of_range",
+                "field": "digits",
+                "message": "Invalid Otpauth payload: [digits] is out of range.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri period zero",
+            "error": {
+                "reason": "out_of_range",
+                "field": "period",
+                "message": "Invalid Otpauth payload: [period] is out of range.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri period huge",
+            "error": {
+                "reason": "out_of_range",
+                "field": "period",
+                "message": "Invalid Otpauth payload: [period] is out of range.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri not otpauth",
+            "error": {
+                "reason": "invalid_format",
+                "field": "uri",
+                "message": "Invalid Otpauth payload: [uri] is not in a valid format.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri too long",
+            "error": {
+                "reason": "too_long",
+                "field": "uri",
+                "message": "Invalid Otpauth payload: [uri] exceeds the maximum length of 1024.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth uri newline",
+            "error": {
+                "reason": "invalid_format",
+                "field": "secret",
+                "message": "Invalid Otpauth payload: [secret] is not in a valid format.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth totp",
+            "qr": "6f7470617574683a2f2f746f74702f41636d65253230253236253230436f3a6a616e652534306578616d706c652e636f6d3f7365637265743d4a425357593344504548504b33505850266973737565723d41636d65253230253236253230436f26616c676f726974686d3d53484131266469676974733d3626706572696f643d3330",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 8,
+                "errorCorrection": "M",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 57,
+                        "bitLength": 468
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 57,
+                        "bitLength": 468
+                    }
+                ],
+                "dataBits": 1037,
+                "capacityBits": 1232,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    2437,
+                    2483,
+                    2517,
+                    2600,
+                    2440,
+                    2633,
+                    2372,
+                    2556
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth totp sha256",
+            "qr": "6f7470617574683a2f2f746f74702f254333253831636d653a6a616e653f7365637265743d4a425357593344504548504b33505850266973737565723d254333253831636d6526616c676f726974686d3d534841323536266469676974733d3826706572696f643d3630",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 6,
+                "errorCorrection": "M",
+                "mask": 3,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 37,
+                        "bitLength": 308
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 53,
+                        "bitLength": 436
+                    }
+                ],
+                "dataBits": 845,
+                "capacityBits": 864,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    2035,
+                    1815,
+                    1813,
+                    1800,
+                    1882,
+                    2027,
+                    2028,
+                    2197
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth totp bad digits",
+            "error": {
+                "reason": "out_of_range",
+                "field": "digits",
+                "message": "Invalid Otpauth payload: [digits] is out of range.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth totp no issuer",
+            "error": {
+                "reason": "required",
+                "field": "issuer",
+                "message": "Invalid Otpauth payload: [issuer] is required.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth totp no account",
+            "error": {
+                "reason": "required",
+                "field": "account",
+                "message": "Invalid Otpauth payload: [account] is required.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth totp period",
+            "error": {
+                "reason": "out_of_range",
+                "field": "period",
+                "message": "Invalid Otpauth payload: [period] is out of range.",
+                "payloadType": "Otpauth"
+            }
+        },
+        {
+            "name": "otpauth hotp",
+            "qr": "6f7470617574683a2f2f686f74702f41636d65253341436f72703a6a616e65253230646f653f7365637265743d4a425357593344504548504b33505850266973737565723d41636d65253341436f727026616c676f726974686d3d534841353132266469676974733d3726636f756e7465723d3432",
+            "sensitivity": "secret",
+            "requirements": {
+                "errorCorrection": null,
+                "maxVersion": null,
+                "segmentation": null,
+                "eci": null,
+                "boostErrorCorrection": null,
+                "locked": [
+                    "sensitivity"
+                ]
+            },
+            "description": "QR code to set up two-factor authentication",
+            "ok": {
+                "version": 7,
+                "errorCorrection": "M",
+                "mask": 5,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 45,
+                        "bitLength": 372
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 16,
+                        "bitLength": 101
+                    },
+                    {
+                        "mode": "byte",
+                        "characterCount": 56,
+                        "bitLength": 460
+                    }
+                ],
+                "dataBits": 933,
+                "capacityBits": 992,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    2233,
+                    2131,
+                    2150,
+                    2281,
+                    2167,
+                    2119,
+                    2393,
+                    2373
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth hotp negative",
+            "error": {
+                "reason": "out_of_range",
+                "field": "counter",
+                "message": "Invalid Otpauth payload: [counter] is out of range.",
+                "payloadType": "Otpauth"
+            }
+        }
+    ],
+    "pending": [
+        {
+            "name": "epc locked level",
+            "error": {
+                "reason": "locked_by_payload",
+                "field": "errorCorrection",
+                "message": "The [errorCorrection] option is fixed by the EpcPayment payload specification and cannot be overridden."
+            }
+        },
+        {
+            "name": "epc same level",
+            "ok": {
+                "version": 6,
+                "errorCorrection": "M",
+                "mask": 4,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 97,
+                        "bitLength": 788
+                    }
+                ],
+                "dataBits": 788,
+                "capacityBits": 864,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    2188,
+                    2057,
+                    2024,
+                    1986,
+                    1779,
+                    1928,
+                    1997,
+                    1947
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "epc max version",
+            "ok": {
+                "version": 6,
+                "errorCorrection": "M",
+                "mask": 4,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 97,
+                        "bitLength": 788
+                    }
+                ],
+                "dataBits": 788,
+                "capacityBits": 864,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    2188,
+                    2057,
+                    2024,
+                    1986,
+                    1779,
+                    1928,
+                    1997,
+                    1947
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "epc boost",
+            "error": {
+                "reason": "locked_by_payload",
+                "field": "boostErrorCorrection",
+                "message": "The [boostErrorCorrection] option is fixed by the EpcPayment payload specification and cannot be overridden."
+            }
+        },
+        {
+            "name": "bysquare eci",
+            "error": {
+                "reason": "locked_by_payload",
+                "field": "eci",
+                "message": "The [eci] option is fixed by the PayBySquare payload specification and cannot be overridden."
+            }
+        },
+        {
+            "name": "bysquare level",
+            "ok": {
+                "version": 7,
+                "errorCorrection": "Q",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 125,
+                        "bitLength": 701
+                    }
+                ],
+                "dataBits": 701,
+                "capacityBits": 704,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    2207,
+                    2165,
+                    2266,
+                    1986,
+                    2269,
+                    2197,
+                    1910,
+                    2066
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "otpauth sensitivity",
+            "error": {
+                "reason": "locked_by_payload",
+                "field": "sensitivity",
+                "message": "The [sensitivity] option is fixed by the Otpauth payload specification and cannot be overridden."
+            }
+        },
+        {
+            "name": "text options",
+            "ok": {
+                "version": 5,
+                "errorCorrection": "L",
+                "mask": 4,
+                "segments": [
+                    {
+                        "mode": "eci",
+                        "characterCount": 0,
+                        "bitLength": 12
+                    },
+                    {
+                        "mode": "alphanumeric",
+                        "characterCount": 10,
+                        "bitLength": 68
+                    }
+                ],
+                "dataBits": 80,
+                "capacityBits": 864,
+                "eciDesignator": 26,
+                "maskPenalties": [],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "text versions",
+            "error": {
+                "reason": "version_range",
+                "field": "version",
+                "message": "Invalid version range 3-2: expected 1 <= min <= max <= 40."
+            }
+        },
+        {
+            "name": "text mask",
+            "error": {
+                "reason": "mask",
+                "field": "mask",
+                "message": "Invalid mask 8: expected 0-7 or null for automatic selection."
+            }
+        },
+        {
+            "name": "text size",
+            "error": {
+                "reason": "size",
+                "field": "size",
+                "message": "Invalid size 8193: expected 1-8192 pixels or null for a responsive symbol."
+            }
+        },
+        {
+            "name": "text margin",
+            "error": {
+                "reason": "margin",
+                "field": "margin",
+                "message": "Invalid margin 65: expected 0-64 modules."
+            }
+        },
+        {
+            "name": "text radius",
+            "error": {
+                "reason": "radius",
+                "field": "radius",
+                "message": "Invalid module radius 0.51: expected 0 < radius <= 0.5."
+            }
+        },
+        {
+            "name": "text radius zero",
+            "error": {
+                "reason": "radius",
+                "field": "radius",
+                "message": "Invalid module radius 0: expected 0 < radius <= 0.5."
+            }
+        },
+        {
+            "name": "text colour",
+            "error": {
+                "reason": "color",
+                "field": "foreground",
+                "message": "Invalid colour for [foreground]: expected #rgb, #rgba, #rrggbb, #rrggbbaa, rgb()/rgba(), a CSS named colour, transparent or currentColor."
+            }
+        },
+        {
+            "name": "text level",
+            "error": {
+                "reason": "error_correction",
+                "field": "errorCorrection",
+                "message": "Invalid error correction level: expected one of L, M, Q, H."
+            }
+        },
+        {
+            "name": "vcard segmentation",
+            "ok": {
+                "version": 4,
+                "errorCorrection": "M",
+                "mask": 6,
+                "segments": [
+                    {
+                        "mode": "byte",
+                        "characterCount": 50,
+                        "bitLength": 412
+                    }
+                ],
+                "dataBits": 412,
+                "capacityBits": 512,
+                "eciDesignator": null,
+                "maskPenalties": [
+                    1514,
+                    1586,
+                    1517,
+                    1473,
+                    1565,
+                    1501,
+                    1434,
+                    1527
+                ],
+                "errorCorrectionBoosted": false
+            }
+        },
+        {
+            "name": "url fits",
+            "ok": {
+                "fits": false,
+                "fits2": true,
+                "fits3": false
+            }
+        }
+    ]
+}

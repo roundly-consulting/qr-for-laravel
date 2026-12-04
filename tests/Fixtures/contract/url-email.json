@@ -1,0 +1,942 @@
+{
+    "urls": [
+        {
+            "url": "http://a",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "https://a.b",
+            "parse": {
+                "scheme": "https"
+            },
+            "ok": {
+                "scheme": "https",
+                "host": "a.b"
+            }
+        },
+        {
+            "url": "HTTPS://EXAMPLE.COM",
+            "parse": {
+                "scheme": "HTTPS"
+            },
+            "ok": {
+                "scheme": "https",
+                "host": "EXAMPLE.COM"
+            }
+        },
+        {
+            "url": "http://a:80",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a:0",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a:65535",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a:65536",
+            "parse": null,
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://a:123456",
+            "parse": null,
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://a:",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://:80",
+            "parse": null,
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://@a",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://u@",
+            "parse": null,
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://u:p@a:1/x",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a?x",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a#x",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a/b:c",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://[::1]",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "[::1]"
+            }
+        },
+        {
+            "url": "http://[::1]:8080",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "[::1]"
+            }
+        },
+        {
+            "url": "http://[::1",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "["
+            }
+        },
+        {
+            "url": "http://a]",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a]"
+            }
+        },
+        {
+            "url": "https://a\\b",
+            "parse": {
+                "scheme": "https"
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http:a",
+            "parse": {
+                "scheme": "http"
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http:/a",
+            "parse": {
+                "scheme": "http"
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http:80",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http:123456",
+            "parse": {
+                "scheme": "http"
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "a:1",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "a:1/x",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "x:y",
+            "parse": {
+                "scheme": "x"
+            },
+            "ok": {
+                "scheme": "x",
+                "host": ""
+            }
+        },
+        {
+            "url": "x-y+z.w://host",
+            "parse": {
+                "scheme": "x-y+z.w"
+            },
+            "ok": {
+                "scheme": "x-y+z.w",
+                "host": "host"
+            }
+        },
+        {
+            "url": "1http://a",
+            "parse": {
+                "scheme": "1http"
+            },
+            "error": {
+                "reason": "unsupported_scheme",
+                "field": "url",
+                "message": "Invalid Url payload: [url] uses a scheme that is not allowed.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "h_ttp://a",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "://a",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": ":80",
+            "parse": null,
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://a b",
+            "parse": {
+                "scheme": "http"
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://a",
+            "parse": {
+                "scheme": "http"
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://ä.de",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "ä.de"
+            }
+        },
+        {
+            "url": "http://a:+80",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a:-1",
+            "parse": null,
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://a: 1",
+            "parse": {
+                "scheme": "http"
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://a%20b",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a%20b"
+            }
+        },
+        {
+            "url": "mailto:",
+            "parse": {
+                "scheme": "mailto"
+            },
+            "ok": {
+                "scheme": "mailto",
+                "host": ""
+            }
+        },
+        {
+            "url": "mailto:x",
+            "parse": {
+                "scheme": "mailto"
+            },
+            "ok": {
+                "scheme": "mailto",
+                "host": ""
+            }
+        },
+        {
+            "url": "file:///etc/passwd",
+            "parse": {
+                "scheme": "file"
+            },
+            "ok": {
+                "scheme": "file",
+                "host": ""
+            }
+        },
+        {
+            "url": "file:///c:/x",
+            "parse": {
+                "scheme": "file"
+            },
+            "ok": {
+                "scheme": "file",
+                "host": ""
+            }
+        },
+        {
+            "url": "http://a:8a",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a:a8",
+            "parse": null,
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://u:p@",
+            "parse": null,
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://a@b@c",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "c"
+            }
+        },
+        {
+            "url": "http://a/@b",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "//a",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "/a",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "?a",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "#a",
+            "parse": {
+                "scheme": null
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "http://a:80:90",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a:00080",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a:8080a",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a?b@c",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "http://a#b@c",
+            "parse": {
+                "scheme": "http"
+            },
+            "ok": {
+                "scheme": "http",
+                "host": "a"
+            }
+        },
+        {
+            "url": "ftp://a:21",
+            "parse": {
+                "scheme": "ftp"
+            },
+            "ok": {
+                "scheme": "ftp",
+                "host": "a"
+            }
+        },
+        {
+            "url": "ws://a\\b",
+            "parse": {
+                "scheme": "ws"
+            },
+            "error": {
+                "reason": "invalid_format",
+                "field": "url",
+                "message": "Invalid Url payload: [url] is not in a valid format.",
+                "payloadType": "Url"
+            }
+        },
+        {
+            "url": "urn:isbn:0451450523",
+            "parse": {
+                "scheme": "urn"
+            },
+            "ok": {
+                "scheme": "urn",
+                "host": ""
+            }
+        },
+        {
+            "url": "news:comp.lang",
+            "parse": {
+                "scheme": "news"
+            },
+            "ok": {
+                "scheme": "news",
+                "host": ""
+            }
+        }
+    ],
+    "emails": [
+        {
+            "email": "a@b.co",
+            "valid": true
+        },
+        {
+            "email": "a@b",
+            "valid": false
+        },
+        {
+            "email": "a.b@c.de",
+            "valid": true
+        },
+        {
+            "email": "a..b@c.de",
+            "valid": false
+        },
+        {
+            "email": ".a@b.co",
+            "valid": false
+        },
+        {
+            "email": "a.@b.co",
+            "valid": false
+        },
+        {
+            "email": "\"a b\"@c.de",
+            "valid": false
+        },
+        {
+            "email": "\"a\\\"b\"@c.de",
+            "valid": true
+        },
+        {
+            "email": "\"a\"b\"@c.de",
+            "valid": false
+        },
+        {
+            "email": "a@[127.0.0.1]",
+            "valid": true
+        },
+        {
+            "email": "a@[256.0.0.1]",
+            "valid": false
+        },
+        {
+            "email": "a@[IPv6:2001:db8::1]",
+            "valid": true
+        },
+        {
+            "email": "a@[IPv6:2001:db8:0:0:0:0:0:1]",
+            "valid": true
+        },
+        {
+            "email": "a@[IPv6:1:2:3:4:5:6:7:8:9]",
+            "valid": false
+        },
+        {
+            "email": "a@[IPv6:::ffff:1.2.3.4]",
+            "valid": true
+        },
+        {
+            "email": "a@[IPv6:1:2:3:4:5::1.2.3.4]",
+            "valid": false
+        },
+        {
+            "email": "a@[ipv6:::1]",
+            "valid": true
+        },
+        {
+            "email": "jána@example.sk",
+            "valid": true
+        },
+        {
+            "email": "a@exämple.sk",
+            "valid": false
+        },
+        {
+            "email": "a@xn--exmple-cua.sk",
+            "valid": true
+        },
+        {
+            "email": "a@-b.co",
+            "valid": false
+        },
+        {
+            "email": "a@b-.co",
+            "valid": false
+        },
+        {
+            "email": "a@b--c.co",
+            "valid": true
+        },
+        {
+            "email": "a@b.c-d",
+            "valid": true
+        },
+        {
+            "email": "a@b.1co",
+            "valid": false
+        },
+        {
+            "email": "a@b.xn--p1ai",
+            "valid": true
+        },
+        {
+            "email": "A@B.CO",
+            "valid": true
+        },
+        {
+            "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@b.co",
+            "valid": true
+        },
+        {
+            "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@b.co",
+            "valid": false
+        },
+        {
+            "email": "a@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.co",
+            "valid": true
+        },
+        {
+            "email": "a@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.co",
+            "valid": false
+        },
+        {
+            "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.co",
+            "valid": false
+        },
+        {
+            "email": "a@b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.b.co",
+            "valid": true
+        },
+        {
+            "email": "\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"\"a\"@b.co",
+            "valid": false
+        },
+        {
+            "email": "a b@c.de",
+            "valid": false
+        },
+        {
+            "email": "a\n@b.co",
+            "valid": false
+        },
+        {
+            "email": "a@b.co\n",
+            "valid": false
+        },
+        {
+            "email": "a@b.co ",
+            "valid": false
+        },
+        {
+            "email": " a@b.co",
+            "valid": false
+        },
+        {
+            "email": "a@@b.co",
+            "valid": false
+        },
+        {
+            "email": "a@b..co",
+            "valid": false
+        },
+        {
+            "email": "a+tag@b.co",
+            "valid": true
+        },
+        {
+            "email": "o'neil@b.co",
+            "valid": true
+        },
+        {
+            "email": "!#$%&'*+-/=?^_`{|}~@b.co",
+            "valid": true
+        },
+        {
+            "email": "a@b_c.co",
+            "valid": false
+        },
+        {
+            "email": "ж@б.рф",
+            "valid": false
+        },
+        {
+            "email": "漢字@例え.jp",
+            "valid": false
+        },
+        {
+            "email": "a@b.co.",
+            "valid": false
+        },
+        {
+            "email": "x?bcc=evil&y=1@example.com",
+            "valid": true
+        },
+        {
+            "email": "\"x,a@evil.com,\"@example.com",
+            "valid": true
+        },
+        {
+            "email": "\"\\\\x01\"@b.co",
+            "valid": true
+        },
+        {
+            "email": "\"\"@b.co",
+            "valid": true
+        },
+        {
+            "email": "\"\"\"@b.co",
+            "valid": false
+        },
+        {
+            "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"@b.co",
+            "valid": false
+        },
+        {
+            "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\"@b.co",
+            "valid": false
+        },
+        {
+            "email": "\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"@b.co",
+            "valid": true
+        },
+        {
+            "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd.eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "valid": false
+        },
+        {
+            "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd.eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee.f",
+            "valid": false
+        },
+        {
+            "email": "a\\b@c.de",
+            "valid": false
+        },
+        {
+            "email": "\"a\\ž\"@b.co",
+            "valid": false
+        },
+        {
+            "email": "\"ž\"@b.co",
+            "valid": true
+        },
+        {
+            "email": "aže@b.co",
+            "valid": true
+        },
+        {
+            "email": "1@2.3",
+            "valid": false
+        },
+        {
+            "email": "a@b.c0m",
+            "valid": true
+        },
+        {
+            "email": "a@[1.2.3]",
+            "valid": false
+        },
+        {
+            "email": "a@[01.2.3.4]",
+            "valid": false
+        },
+        {
+            "email": "a@[IPv6:a:b:c:d:e:f:a:b]",
+            "valid": true
+        },
+        {
+            "email": "a@[IPv6:a::b::c]",
+            "valid": false
+        },
+        {
+            "email": "a@[IPv6:1:2:3:4:5:6:7::]",
+            "valid": false
+        },
+        {
+            "email": "a@[IPv6:1:2:3:4:5:6::1.2.3.4]",
+            "valid": false
+        }
+    ]
+}

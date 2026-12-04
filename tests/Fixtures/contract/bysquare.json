@@ -1,0 +1,1423 @@
+{
+    "cases": [
+        {
+            "name": "order",
+            "setting": "default",
+            "ok": {
+                "serialized": "qr-0001\t1\t1\t125.5\tEUR\t20261015\t20260042\t0308\t1\tREF/1\tFaktura 2026-0042 - dakujeme ss\t1\tSK9611000000002918599669\tTATRSKBX\t0\t0\tJana Novakova\tHlavna 1\tKosice",
+                "code": "0809S000C06RQB86H2A759FHMPR50L3206095IGRRMVG1GB5EFHCE79328Q1RC9MRJEUCVQ3SP4R538NQBHD846LJA8D9LOBBT1E0TLQG2NBCA8LRB17BKK0I11RDTSI0POF64VK1462DQBM91K32BFQR5DHFA7JB8S5RT8ANL2D1TT6KBFLH955IJM79FELR4PFRGBFHA66O2JRA0A9PTDJNS4OODPNNNQRJVT1D6G00"
+            }
+        },
+        {
+            "name": "order",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "order",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "qr-0001\t1\t1\t125.5\tEUR\t20261015\t20260042\t0308\t1\tREF/1\tFaktúra 2026-0042 – ďakujeme ß 李明\t1\tSK9611000000002918599669\tTATRSKBX\t0\t0\tJana Nováková\tHlavná 1\tKošice",
+                "code": "040AQ000FIPTIA63CKTDTEGN68RUTFUP4QCHABVELD6F852BEK8U1A9ARBE9FAJ10GPKPK8VKJ40BN48ETU9B4DRMGSRM0GSFGKPTCRUQ3440DF5LPCK29CRFJRTO5DPDNO3D6DHHCHSKF5II062QVKF48UNDRRMQPDG3ADF97UGSDAPTI6DEAB3OCEBJ6PR5FFBQFPCC0HUQEH1GU284LJKPFOV947QQL6Q11RLB7NFUFF44LGLOGR6SQ5UKF0I73TM1K80"
+            }
+        },
+        {
+            "name": "order",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "qr-0001\t1\t1\t125.5\tEUR\t20261015\t20260042\t0308\t1\tREF/1\tFaktúra 2026-0042 – ďakujeme ß 李明\t1\tSK9611000000002918599669\tTATRSKBX\t0\t0\tJana Nováková\tHlavná 1\tKošice",
+                "code": "080AQ000FIPTIA63CKTDTEGN68RUTFUP4QCHABVELD6F852BEK8U1A9ARBE9FAJ10GPKPK8VKJ40BN48ETU9B4DRMGSRM0GSFGKPTCRUQ3440DF5LPCK29CRFJRTO5DPDNO3D6DHHCHSKF5II062QVKF48UNDRRMQPDG3ADF97UGSDAPTI6DEAB3OCEBJ6PR5FFBQFPCC0HUQEH1GU284LJKPFOV947QQL6Q11RLB7NFUFF44LGLOGR6SQ5UKF0I73TM1K80"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "default",
+            "ok": {
+                "serialized": "\t1\t1\t\tCZK\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tUtulok Labka\t\t",
+                "code": "08044000A40P4S34QHVLL3ULP7EH1HDNORHK883V7DTIOUMKKK7LS27FDI5GHVFIE584IAMHCOAF1K35N1SL7CHBFGMMGR7VVCURVVIJDJ00"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t\tCZK\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tÚtulok Labka\t\t",
+                "code": "0404600068FKAJP4FK5O60DET5ONJP9EUBJQ6S2SV53E4SQV7O8D8PAD9UFQOL1T6GSESG68U65SVR3A8VL55IGBTF3QJR6J5A367VVVVA01800"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t\tCZK\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tÚtulok Labka\t\t",
+                "code": "0804600068FKAJP4FK5O60DET5ONJP9EUBJQ6S2SV53E4SQV7O8D8PAD9UFQOL1T6GSESG68U65SVR3A8VL55IGBTF3QJR6J5A367VVVVA01800"
+            }
+        },
+        {
+            "name": "standing order",
+            "setting": "default",
+            "ok": {
+                "serialized": "qr-0002\t1\t2\t30\tEUR\t\t\t\t\t\t\t2\tSK9611000000002918599669\t\tCZ6508000000192000145399\tGIBACZPX\t1\t15\t2113\tm\t20271231\t0\tMesto Kosice\t\tKosice",
+                "code": "0808C0009A9GKQC3ODH8NN23156MFQ2TL5GNTBG40ILFT2J45T7HGSIVSBN3SDCVHT3TH68H8UTRA4252IUT6S2TNEG6RTVQ0KJN5CEUMGNP1B21IN2H971EMGFR5OOIBP059S2RPN5EUTODHJ88JO5INOSMCCH8IFFEM5SGAER6OJ103BBHVHULF0KVVR9OP000"
+            }
+        },
+        {
+            "name": "standing order",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "qr-0002\t1\t2\t30\tEUR\t\t\t\t\t\t\t2\tSK9611000000002918599669\t\tCZ6508000000192000145399\tGIBACZPX\t1\t15\t2113\tm\t20271231\t0\tMesto Košice\t\tKošice",
+                "code": "0408G000BEK8N1EVL35RF33UJOJ6DHUNM0F2K9KJ9B456NO8SKH75HHSSIPGB0F9BUR1FB5DTFLA16A0M4U456PE150HMJKNANRVDIFKESESLL3M72T9DHKOT36AUR7F8T5AKJ8S6OGU3602C1DH7302J5JPKNQN4MNPMUKHJFEI8IN9IAFIONU3OMV5G97UUIU80"
+            }
+        },
+        {
+            "name": "standing order",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "qr-0002\t1\t2\t30\tEUR\t\t\t\t\t\t\t2\tSK9611000000002918599669\t\tCZ6508000000192000145399\tGIBACZPX\t1\t15\t2113\tm\t20271231\t0\tMesto Košice\t\tKošice",
+                "code": "0808G000BEK8N1EVL35RF33UJOJ6DHUNM0F2K9KJ9B456NO8SKH75HHSSIPGB0F9BUR1FB5DTFLA16A0M4U456PE150HMJKNANRVDIFKESESLL3M72T9DHKOT36AUR7F8T5AKJ8S6OGU3602C1DH7302J5JPKNQN4MNPMUKHJFEI8IN9IAFIONU3OMV5G97UUIU80"
+            }
+        },
+        {
+            "name": "weekly standing order",
+            "setting": "default",
+            "ok": {
+                "serialized": "\t1\t2\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t1\t7\t\tw\t\t0\tB\t\t",
+                "code": "080420006UB918F09C5IOG78S4H5BU532G1TCF188TUJ97TJKIISG31UFI5A1FPIV3QSDHI088FIIRNSTUL9PJO02QG0P3VVVVG1V000"
+            }
+        },
+        {
+            "name": "weekly standing order",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "weekly standing order",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t2\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t1\t7\t\tw\t\t0\tB\t\t",
+                "code": "040420006UB918F09C5IOG78S4H5BU532G1TCF188TUJ97TJKIISG31UFI5A1FPIV3QSDHI088FIIRNSTUL9PJO02QG0P3VVVVG1V000"
+            }
+        },
+        {
+            "name": "weekly standing order",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t2\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t1\t7\t\tw\t\t0\tB\t\t",
+                "code": "080420006UB918F09C5IOG78S4H5BU532G1TCF188TUJ97TJKIISG31UFI5A1FPIV3QSDHI088FIIRNSTUL9PJO02QG0P3VVVVG1V000"
+            }
+        },
+        {
+            "name": "daily standing order",
+            "setting": "default",
+            "ok": {
+                "serialized": "\t1\t2\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t1\t\t\td\t\t0\tB\t\t",
+                "code": "080400001I8O41H7EMH7N1FF4KCLHVPI7Q46RDJVGOEVHA828VEU406BUEV9K5F2HD1B5N5M2IL7AKCP7QSCER36C0M7PD4HVT8FS000"
+            }
+        },
+        {
+            "name": "daily standing order",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "daily standing order",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t2\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t1\t\t\td\t\t0\tB\t\t",
+                "code": "040400001I8O41H7EMH7N1FF4KCLHVPI7Q46RDJVGOEVHA828VEU406BUEV9K5F2HD1B5N5M2IL7AKCP7QSCER36C0M7PD4HVT8FS000"
+            }
+        },
+        {
+            "name": "daily standing order",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t2\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t1\t\t\td\t\t0\tB\t\t",
+                "code": "080400001I8O41H7EMH7N1FF4KCLHVPI7Q46RDJVGOEVHA828VEU406BUEV9K5F2HD1B5N5M2IL7AKCP7QSCER36C0M7PD4HVT8FS000"
+            }
+        },
+        {
+            "name": "direct debit",
+            "setting": "default",
+            "ok": {
+                "serialized": "\t1\t4\t19.99\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\tTATRSKBX\t0\t1\t1\t1\t1\t2\torig\tMANDATE-2026-7\tSK12ZZZ70000000001\tC-1\t50\t20281231\tPoistovna, a.s.\t\t",
+                "code": "080920000I4PDL925LP0FBSFPB2MQA6LBBK9611M9033R55GMOQPE8O0PUDNBUD8VUNRSRBHEQ9F4Q6JM728VCEJ76ML0M5NF2DLLOJA5P68RN2BD9ETL07QF5HNK9CN2IKFVE5R17OT9UOQ8SE1H370SGIJ85IJJJCQAGF7DM69PG97RBF62U0R8I8F9QH0O2IU7MKL7K427VVEJRO00"
+            }
+        },
+        {
+            "name": "direct debit",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t4\t19.99\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\tTATRSKBX\t0\t1\t1\t1\t1\t2\torig\tMANDATE-2026-7\tSK12ZZZ70000000001\tC-1\t50\t20281231\tPoisťovňa, a.s.\t\t",
+                "code": "040960002S8RP8S69T11GOIB6DP2RFKCRQU0MJ4LHQSSE6OR8646OEMG6REP28UCFST3CQGI1K8T7QKQEJHK92L6Q3NS9KTTSMFPLIG4FU04BAG5RP65DGULAECEETA2H9HD89VQ5B1SD8FFDONQ27K0HRPD2B9T0OH70IME4JF28ERK5J67PFTENL25UFK1A83CDLHE7LB1EEL9VVC3JO00"
+            }
+        },
+        {
+            "name": "direct debit",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t4\t19.99\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\tTATRSKBX\t0\t1\t1\t1\t1\t2\torig\tMANDATE-2026-7\tSK12ZZZ70000000001\tC-1\t50\t20281231\tPoisťovňa, a.s.\t\t",
+                "code": "080960002S8RP8S69T11GOIB6DP2RFKCRQU0MJ4LHQSSE6OR8646OEMG6REP28UCFST3CQGI1K8T7QKQEJHK92L6Q3NS9KTTSMFPLIG4FU04BAG5RP65DGULAECEETA2H9HD89VQ5B1SD8FFDONQ27K0HRPD2B9T0OH70IME4JF28ERK5J67PFTENL25UFK1A83CDLHE7LB1EEL9VVC3JO00"
+            }
+        },
+        {
+            "name": "direct debit bare",
+            "setting": "default",
+            "ok": {
+                "serialized": "\t1\t4\t\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t1\t\t\t\t\t\t\t\t\t\t\tB\t\t",
+                "code": "080420004IPC8JUER5A5D04PTPN6GROEHE53COCV7C6O8AFD0T4V74JRCM1VO1J8KP4MKUF0MC5DS4Q1AQUOBVVVQGBC000"
+            }
+        },
+        {
+            "name": "direct debit bare",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit bare",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t4\t\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t1\t\t\t\t\t\t\t\t\t\t\tB\t\t",
+                "code": "040420004IPC8JUER5A5D04PTPN6GROEHE53COCV7C6O8AFD0T4V74JRCM1VO1J8KP4MKUF0MC5DS4Q1AQUOBVVVQGBC000"
+            }
+        },
+        {
+            "name": "direct debit bare",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t4\t\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t1\t\t\t\t\t\t\t\t\t\t\tB\t\t",
+                "code": "080420004IPC8JUER5A5D04PTPN6GROEHE53COCV7C6O8AFD0T4V74JRCM1VO1J8KP4MKUF0MC5DS4Q1AQUOBVVVQGBC000"
+            }
+        },
+        {
+            "name": "two payments",
+            "setting": "default",
+            "ok": {
+                "serialized": "INV-2\t2\t1\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\t1\t2.5\tCZK\t\t\t\t\t\t\t1\tCZ6508000000192000145399\t\t0\t0\tFirst\t\t\tDruhy\t\t",
+                "code": "0807I000CKK4PALI92O2K3HFG6OIG1JU7HAVMMCKMB5B5JKO3O9A4DOROCA4OIK6MI713PJN10UPF2AD206G349KHKR6U2H1MBEL66UF2PCUKC3S6C2CFDPCH2T07ESRVHHVNT8T55T6CA3S6L6VVVVQD3000"
+            }
+        },
+        {
+            "name": "two payments",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "two payments",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "INV-2\t2\t1\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\t1\t2.5\tCZK\t\t\t\t\t\t\t1\tCZ6508000000192000145399\t\t0\t0\tFirst\t\t\tDruhý\t\t",
+                "code": "0407K0001804QJ2OEV1DKQAMJ5D2C6O62VCH9HO79L0KTCULVVAMR9P3L3CQ9EBE6D3OL9QPHK1MUNMOO0KMS24319H2J9NMSC5L12SH21ADHSE9Q9SK7GTOGRBJR39VL7888VQQ7QIMJP4F2E2OCONHVJ4IN00"
+            }
+        },
+        {
+            "name": "two payments",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "INV-2\t2\t1\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\t1\t2.5\tCZK\t\t\t\t\t\t\t1\tCZ6508000000192000145399\t\t0\t0\tFirst\t\t\tDruhý\t\t",
+                "code": "0807K0001804QJ2OEV1DKQAMJ5D2C6O62VCH9HO79L0KTCULVVAMR9P3L3CQ9EBE6D3OL9QPHK1MUNMOO0KMS24319H2J9NMSC5L12SH21ADHSE9Q9SK7GTOGRBJR39VL7888VQQ7QIMJP4F2E2OCONHVJ4IN00"
+            }
+        },
+        {
+            "name": "jpy",
+            "setting": "default",
+            "ok": {
+                "serialized": "\t1\t1\t1500\tJPY\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tYen\t\t",
+                "code": "0803Q000940H2BQ7LL4O3QAREK0K9DIO65JLA23GHBORB6SR3H4E6521I3IGHAMBVK5N9PHG9FQE1P9G3AEUIRL3C2FVR0CE00"
+            }
+        },
+        {
+            "name": "jpy",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "jpy",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t1500\tJPY\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tYen\t\t",
+                "code": "0403Q000940H2BQ7LL4O3QAREK0K9DIO65JLA23GHBORB6SR3H4E6521I3IGHAMBVK5N9PHG9FQE1P9G3AEUIRL3C2FVR0CE00"
+            }
+        },
+        {
+            "name": "jpy",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t1500\tJPY\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tYen\t\t",
+                "code": "0803Q000940H2BQ7LL4O3QAREK0K9DIO65JLA23GHBORB6SR3H4E6521I3IGHAMBVK5N9PHG9FQE1P9G3AEUIRL3C2FVR0CE00"
+            }
+        },
+        {
+            "name": "beneficiary blank after deburr",
+            "setting": "default",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "beneficiary.name",
+                "message": "Invalid PAY by square payload: [beneficiary.name] contains characters that ASCII cannot represent.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "beneficiary blank after deburr",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "beneficiary blank after deburr",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\t李明\t\t",
+                "code": "04040000DO8ONB809BRQ708DA91J1U8TF4N0GANQ9PCNGJ4DJJMHUU9U6UNFK31QEPRVB96IFIPIL5JVNRSU1EH2I8IRDOSDVVALT800"
+            }
+        },
+        {
+            "name": "beneficiary blank after deburr",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\t李明\t\t",
+                "code": "08040000DO8ONB809BRQ708DA91J1U8TF4N0GANQ9PCNGJ4DJJMHUU9U6UNFK31QEPRVB96IFIPIL5JVNRSU1EH2I8IRDOSDVVALT800"
+            }
+        },
+        {
+            "name": "note grows past 140",
+            "setting": "default",
+            "error": {
+                "reason": "too_long",
+                "field": "note",
+                "message": "Invalid PAY by square payload: [note] exceeds the maximum length of 140.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "note grows past 140",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "unsupported_in_version",
+                "field": "beneficiary",
+                "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "note grows past 140",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t0.01\tEUR\t\t\t\t\t\tßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßß\t1\tSK9611000000002918599669\t\t0\t0\tB\t\t",
+                "code": "040CI0006I7JS9108H9R5DF32CK32AN3SO8GO06POGSGLRJ17R5BPRAEMONJNLGPNVCMOQC18CJT4G3KHCD79GQ3DPK7L7VUO80E0"
+            }
+        },
+        {
+            "name": "note grows past 140",
+            "setting": "1.2.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t0.01\tEUR\t\t\t\t\t\tßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßß\t1\tSK9611000000002918599669\t\t0\t0\tB\t\t",
+                "code": "080CI0006I7JS9108H9R5DF32CK32AN3SO8GO06POGSGLRJ17R5BPRAEMONJNLGPNVCMOQC18CJT4G3KHCD79GQ3DPK7L7VUO80E0"
+            }
+        },
+        {
+            "name": "no beneficiary",
+            "setting": "default",
+            "error": {
+                "reason": "required",
+                "field": "beneficiary.name",
+                "message": "Invalid PAY by square payload: [beneficiary.name] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no beneficiary",
+            "setting": "1.0.0",
+            "ok": {
+                "serialized": "\t1\t1\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0",
+                "code": "0003E0009MF4PA4T8PE7QHI1THCM5MSTH9FQRAJVS67JBO0MVUHQ9KFEKP8H115O6Q9TIPHG8SD6GDT2UVVVUTPTG000"
+            }
+        },
+        {
+            "name": "no beneficiary",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t0.01\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\t\t\t",
+                "code": "0403K000FE0DH63NIOQFKG19730JTLK0U45AQVH7ILR2HA17SQVBSMIS4H2AM792E5705B66R6V7JDIIPFMLVVT1UH000"
+            }
+        },
+        {
+            "name": "no beneficiary",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "required",
+                "field": "beneficiary.name",
+                "message": "Invalid PAY by square payload: [beneficiary.name] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no payments",
+            "setting": "default",
+            "error": {
+                "reason": "required",
+                "field": "payments",
+                "message": "Invalid PAY by square payload: [payments] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no payments",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "required",
+                "field": "payments",
+                "message": "Invalid PAY by square payload: [payments] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no payments",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "required",
+                "field": "payments",
+                "message": "Invalid PAY by square payload: [payments] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no payments",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "required",
+                "field": "payments",
+                "message": "Invalid PAY by square payload: [payments] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "too many payments",
+            "setting": "default",
+            "error": {
+                "reason": "out_of_range",
+                "field": "payments",
+                "message": "Invalid PAY by square payload: [payments] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "too many payments",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "out_of_range",
+                "field": "payments",
+                "message": "Invalid PAY by square payload: [payments] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "too many payments",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "out_of_range",
+                "field": "payments",
+                "message": "Invalid PAY by square payload: [payments] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "too many payments",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "out_of_range",
+                "field": "payments",
+                "message": "Invalid PAY by square payload: [payments] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "long invoice id",
+            "setting": "default",
+            "error": {
+                "reason": "too_long",
+                "field": "invoiceId",
+                "message": "Invalid PAY by square payload: [invoiceId] exceeds the maximum length of 10.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "long invoice id",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "too_long",
+                "field": "invoiceId",
+                "message": "Invalid PAY by square payload: [invoiceId] exceeds the maximum length of 10.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "long invoice id",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "too_long",
+                "field": "invoiceId",
+                "message": "Invalid PAY by square payload: [invoiceId] exceeds the maximum length of 10.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "long invoice id",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "too_long",
+                "field": "invoiceId",
+                "message": "Invalid PAY by square payload: [invoiceId] exceeds the maximum length of 10.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no accounts",
+            "setting": "default",
+            "error": {
+                "reason": "required",
+                "field": "accounts",
+                "message": "Invalid PAY by square payload: [accounts] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no accounts",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "required",
+                "field": "accounts",
+                "message": "Invalid PAY by square payload: [accounts] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no accounts",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "required",
+                "field": "accounts",
+                "message": "Invalid PAY by square payload: [accounts] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no accounts",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "required",
+                "field": "accounts",
+                "message": "Invalid PAY by square payload: [accounts] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "negative amount",
+            "setting": "default",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid PAY by square payload: [amount] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "negative amount",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid PAY by square payload: [amount] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "negative amount",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid PAY by square payload: [amount] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "negative amount",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid PAY by square payload: [amount] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "huge amount",
+            "setting": "default",
+            "error": {
+                "reason": "required",
+                "field": "beneficiary.name",
+                "message": "Invalid PAY by square payload: [beneficiary.name] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "huge amount",
+            "setting": "1.0.0",
+            "ok": {
+                "serialized": "\t1\t1\t100000000000000\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0",
+                "code": "000440003EI08ISG9CDVILSTV8T9VJ04M4BICTA93J4UTHOL9M822D8P6U5JTNCD1CMPNVVLPOFO4LFVVRL2700"
+            }
+        },
+        {
+            "name": "huge amount",
+            "setting": "1.1.0 no deburr",
+            "ok": {
+                "serialized": "\t1\t1\t100000000000000\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\t\t\t",
+                "code": "0404A0007KN06A809C98Q7N8R978OAG5J7HJRSFJ04POU6L76MB1GHBE4DPTI2LPGSKNONT1CVCK644TRVVFJ9M0"
+            }
+        },
+        {
+            "name": "huge amount",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "required",
+                "field": "beneficiary.name",
+                "message": "Invalid PAY by square payload: [beneficiary.name] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "mismatched currency",
+            "setting": "default",
+            "error": {
+                "reason": "currency_mismatch",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use the same currency as the payment.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "mismatched currency",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "currency_mismatch",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use the same currency as the payment.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "mismatched currency",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "currency_mismatch",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use the same currency as the payment.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "mismatched currency",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "currency_mismatch",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use the same currency as the payment.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no currency",
+            "setting": "default",
+            "error": {
+                "reason": "required",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no currency",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "required",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no currency",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "required",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "no currency",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "required",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] is required.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad currency",
+            "setting": "default",
+            "error": {
+                "reason": "currency_not_iso",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad currency",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "currency_not_iso",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad currency",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "currency_not_iso",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad currency",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "currency_not_iso",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "unknown currency",
+            "setting": "default",
+            "error": {
+                "reason": "currency_not_iso",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "unknown currency",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "currency_not_iso",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "unknown currency",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "currency_not_iso",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "unknown currency",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "currency_not_iso",
+                "field": "currency",
+                "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad symbol",
+            "setting": "default",
+            "error": {
+                "reason": "invalid_format",
+                "field": "variableSymbol",
+                "message": "Invalid PAY by square payload: [variableSymbol] is not in a valid format.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad symbol",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "invalid_format",
+                "field": "variableSymbol",
+                "message": "Invalid PAY by square payload: [variableSymbol] is not in a valid format.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad symbol",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "invalid_format",
+                "field": "variableSymbol",
+                "message": "Invalid PAY by square payload: [variableSymbol] is not in a valid format.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad symbol",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "invalid_format",
+                "field": "variableSymbol",
+                "message": "Invalid PAY by square payload: [variableSymbol] is not in a valid format.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad constant symbol",
+            "setting": "default",
+            "error": {
+                "reason": "invalid_format",
+                "field": "constantSymbol",
+                "message": "Invalid PAY by square payload: [constantSymbol] is not in a valid format.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad constant symbol",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "invalid_format",
+                "field": "constantSymbol",
+                "message": "Invalid PAY by square payload: [constantSymbol] is not in a valid format.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad constant symbol",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "invalid_format",
+                "field": "constantSymbol",
+                "message": "Invalid PAY by square payload: [constantSymbol] is not in a valid format.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "bad constant symbol",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "invalid_format",
+                "field": "constantSymbol",
+                "message": "Invalid PAY by square payload: [constantSymbol] is not in a valid format.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "long note",
+            "setting": "default",
+            "error": {
+                "reason": "too_long",
+                "field": "note",
+                "message": "Invalid PAY by square payload: [note] exceeds the maximum length of 140.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "long note",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "too_long",
+                "field": "note",
+                "message": "Invalid PAY by square payload: [note] exceeds the maximum length of 140.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "long note",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "too_long",
+                "field": "note",
+                "message": "Invalid PAY by square payload: [note] exceeds the maximum length of 140.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "long note",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "too_long",
+                "field": "note",
+                "message": "Invalid PAY by square payload: [note] exceeds the maximum length of 140.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order bad day",
+            "setting": "default",
+            "error": {
+                "reason": "out_of_range",
+                "field": "standingOrder.day",
+                "message": "Invalid PAY by square payload: [standingOrder.day] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order bad day",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "out_of_range",
+                "field": "standingOrder.day",
+                "message": "Invalid PAY by square payload: [standingOrder.day] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order bad day",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "out_of_range",
+                "field": "standingOrder.day",
+                "message": "Invalid PAY by square payload: [standingOrder.day] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order bad day",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "out_of_range",
+                "field": "standingOrder.day",
+                "message": "Invalid PAY by square payload: [standingOrder.day] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order daily day",
+            "setting": "default",
+            "error": {
+                "reason": "out_of_range",
+                "field": "standingOrder.day",
+                "message": "Invalid PAY by square payload: [standingOrder.day] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order daily day",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "out_of_range",
+                "field": "standingOrder.day",
+                "message": "Invalid PAY by square payload: [standingOrder.day] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order daily day",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "out_of_range",
+                "field": "standingOrder.day",
+                "message": "Invalid PAY by square payload: [standingOrder.day] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "standing order daily day",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "out_of_range",
+                "field": "standingOrder.day",
+                "message": "Invalid PAY by square payload: [standingOrder.day] is out of range.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit max amount currency",
+            "setting": "default",
+            "error": {
+                "reason": "currency_mismatch",
+                "field": "directDebit.maxAmount",
+                "message": "Invalid PAY by square payload: [directDebit.maxAmount] must use the same currency as the payment.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit max amount currency",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "currency_mismatch",
+                "field": "directDebit.maxAmount",
+                "message": "Invalid PAY by square payload: [directDebit.maxAmount] must use the same currency as the payment.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit max amount currency",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "currency_mismatch",
+                "field": "directDebit.maxAmount",
+                "message": "Invalid PAY by square payload: [directDebit.maxAmount] must use the same currency as the payment.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit max amount currency",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "currency_mismatch",
+                "field": "directDebit.maxAmount",
+                "message": "Invalid PAY by square payload: [directDebit.maxAmount] must use the same currency as the payment.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit long mandate",
+            "setting": "default",
+            "error": {
+                "reason": "too_long",
+                "field": "directDebit.mandateId",
+                "message": "Invalid PAY by square payload: [directDebit.mandateId] exceeds the maximum length of 35.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit long mandate",
+            "setting": "1.0.0",
+            "error": {
+                "reason": "too_long",
+                "field": "directDebit.mandateId",
+                "message": "Invalid PAY by square payload: [directDebit.mandateId] exceeds the maximum length of 35.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit long mandate",
+            "setting": "1.1.0 no deburr",
+            "error": {
+                "reason": "too_long",
+                "field": "directDebit.mandateId",
+                "message": "Invalid PAY by square payload: [directDebit.mandateId] exceeds the maximum length of 35.",
+                "payloadType": "PAY by square"
+            }
+        },
+        {
+            "name": "direct debit long mandate",
+            "setting": "1.2.0 no deburr",
+            "error": {
+                "reason": "too_long",
+                "field": "directDebit.mandateId",
+                "message": "Invalid PAY by square payload: [directDebit.mandateId] exceeds the maximum length of 35.",
+                "payloadType": "PAY by square"
+            }
+        }
+    ],
+    "decoded": [
+        {
+            "name": "wire payment order with invoice id",
+            "code": "0808K00010RH4VAVH41EETVJA7UMOIDSJ552RLD2QCLTFEAR7G4BEVQV5A97J0TQBH8FLEG4EN2HQ39VK16M281M2RIC7997MQ3528LEAMTPQBEANL6UTFCLQO48D5PMT9VST6RDDHCCH73TF7D7H9CHUVTJEIGLSSSRIK1RQ24I8QSS3679ONPD7BBSPE2BFVVTJEK000",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "qr-0001\t1\t1\t125.5\tEUR\t20261015\t20260042\t0308\t\t\tFaktura 2026-0042\t1\tSK9611000000002918599669\tTATRSKBX\t0\t0\tJana Novakova\tHlavna 1\tKosice"
+            }
+        },
+        {
+            "name": "wire minimal order",
+            "code": "080480005E88HSELL5B9A74IC0HSKROD4GT0SREBUNTUG8RT68Q0DBFPF10D97R84601C5AH7NQD4PJTETO5VFADVMRRC58BGEVVV8850000",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t1\t0\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tJana Novakova\t\t"
+            }
+        },
+        {
+            "name": "wire standing order",
+            "code": "0805M000E0J9BQV3KOIL9JVFD283N1S8KNER59D90D67SHQKH90450IK2PBJF11T7I7GQLEPUUPP50D75BL220VG8Q506FA8FANTDLVF5FF7GR9EBEGH912SRV204V763KBFVPUCS000",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "qr-0004\t1\t2\t45.9\tEUR\t\t\t\t\t\t\t1\tSK5681800000007000157042\t\t1\t1\t65\tq\t\t0\tMesto Kosice\t\tKosice"
+            }
+        },
+        {
+            "name": "wire direct debit",
+            "code": "0808G000EQDOFAB09C4VSMII76NVLLTFN5PIMLVC98IHMG29IA3AGCCD7I1968DUJEQVCIGV4KQCPP54QSEIKUOH45KVBCAPD4GDFUE71HV0BH60P8GCUURTL5OFRI515JE6682OUB946FO3S9FJ1HGBPMF5IKEC5N4DJEQQIKTCCPBR4UV5E9159QMSHVPP75000",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t4\t19.99\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\tTATRSKBX\t0\t1\t1\t1\t\t\t\tMANDATE-2026-7\tSK12ZZZ70000000001\t\t50\t20281231\tPoistovna, a.s.\t\t"
+            }
+        },
+        {
+            "name": "own",
+            "code": "08050000DEFD52KG92PSOB3F5KEBS0NBBJP5AG2DUUND1BE19KEUT09UQTR2P98L8J8IR5GSJAF2FE7JB35FUIF1SQ7F9Q4FG90CJL97MNGP9GAD6FID4FVTVD080",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t1\t125.5\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\tTATRSKBX\t0\t0\tJana Novakova\t\t"
+            }
+        },
+        {
+            "name": "lower case padded",
+            "code": " 08050000defd52kg92psob3f5kebs0nbbjp5ag2duund1be19keut09uqtr2p98l8j8ir5gsjaf2fe7jb35fuif1sq7f9q4fg90cjl97mngp9gad6fid4fvtvd080== ",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t1\t125.5\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\tTATRSKBX\t0\t0\tJana Novakova\t\t"
+            }
+        },
+        {
+            "name": "not base32hex",
+            "code": "WXYZ",
+            "error": {
+                "reason": "bysquare_base32hex",
+                "field": null,
+                "message": "The PAY by square string is not valid base32hex."
+            }
+        },
+        {
+            "name": "empty",
+            "code": "",
+            "error": {
+                "reason": "bysquare_base32hex",
+                "field": null,
+                "message": "The PAY by square string is not valid base32hex."
+            }
+        },
+        {
+            "name": "too long",
+            "code": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "error": {
+                "reason": "bysquare_base32hex",
+                "field": null,
+                "message": "The PAY by square string is not valid base32hex."
+            }
+        },
+        {
+            "name": "short header",
+            "code": "0000",
+            "error": {
+                "reason": "bysquare_header",
+                "field": null,
+                "message": "The PAY by square header does not describe a supported payment document."
+            }
+        },
+        {
+            "name": "bad type",
+            "code": "20010000000000000000000",
+            "error": {
+                "reason": "bysquare_header",
+                "field": null,
+                "message": "The PAY by square header does not describe a supported payment document."
+            }
+        },
+        {
+            "name": "bad version",
+            "code": "0C010000000000000000000",
+            "error": {
+                "reason": "bysquare_header",
+                "field": null,
+                "message": "The PAY by square header does not describe a supported payment document."
+            }
+        },
+        {
+            "name": "bad document type",
+            "code": "00810000000000000000000",
+            "error": {
+                "reason": "bysquare_header",
+                "field": null,
+                "message": "The PAY by square header does not describe a supported payment document."
+            }
+        },
+        {
+            "name": "short length",
+            "code": "00006000000000000000000",
+            "error": {
+                "reason": "bysquare_length",
+                "field": null,
+                "message": "The PAY by square length field is inconsistent with the data."
+            }
+        },
+        {
+            "name": "bad lzma",
+            "code": "00010001081G8186",
+            "error": {
+                "reason": "bysquare_lzma",
+                "field": null,
+                "message": "Corrupt LZMA stream: the range coder header is invalid."
+            }
+        },
+        {
+            "name": "truncated",
+            "code": "08050000DEFD52KG92PSOB3F5KEBS0NBBJP5AG2DUUND1BE19KEUT09UQTR2P98L8J8IR5GSJAF2FE7JB35FUIF1SQ7F9Q4FG90CJL97MNGP9GAD6FID4",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t1\t125.5\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\tTATRSKBX\t0\t0\tJana Novakova\t\t"
+            }
+        },
+        {
+            "name": "frame bad crc",
+            "code": "0803G00001K8194SCF7DSUIL9QFCVV7DTGE5P7QASPJL1MARJC9PGLHF2IK6190OB50PLSR86QLVVVRSNU000",
+            "error": {
+                "reason": "bysquare_crc",
+                "field": null,
+                "message": "The PAY by square checksum does not match the data."
+            }
+        },
+        {
+            "name": "frame missing fields",
+            "code": "0800S0007CFC42MD6RV220LA4M5RJRQHVVUPMG00",
+            "error": {
+                "reason": "bysquare_fields",
+                "field": null,
+                "message": "The PAY by square data has the wrong number of fields for its version."
+            }
+        },
+        {
+            "name": "frame extra fields",
+            "code": "0803S0008ULL88SG9C63MB40VVO6TCR640E395HUA9UE9FSK3OISILKGEIABESK6R0SBO5U9D0424RV43KN1VPS9RVVVDHFH00",
+            "error": {
+                "reason": "bysquare_fields",
+                "field": null,
+                "message": "The PAY by square data has the wrong number of fields for its version."
+            }
+        },
+        {
+            "name": "frame bad payment type",
+            "code": "0803G00091HJJCG8PP43V8IOBIHG27U8U20C6LF6EF8O16C3QBANU24OIPH8IU2SFRBDMKV3G637RIVVFVVUU3V000",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "type",
+                "message": "The PAY by square field [type] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame bad count",
+            "code": "0800C0001KJI328592V1CE2VVVVG1V0000",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "paymentsCount",
+                "message": "The PAY by square field [paymentsCount] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame newline count",
+            "code": "0803I000F6I3SOLPP2V9DP1VUCEI99BK0606CFEP2KDPGGKINEAQ8QULMMUC2NP4026OS9KHI45437PVOCO5VVODUA000",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t1\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tB\t\t"
+            }
+        },
+        {
+            "name": "frame bad date",
+            "code": "080400004O9TILHEP2RC9FIKP1VIK1O5M500KKMD9C7FDE87OB87U82736UD6EUOL71S18D1UPBT81DHBSI40H531C3VVVUSVDG00",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "dueDate",
+                "message": "The PAY by square field [dueDate] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame good date",
+            "code": "08040000CG7PA09PFBQEF0NFERDME9UQ25DTT20FDSK7234IK71B06L892AFKFB15HT6NHKCUCMTJ634U5VNKRNV5AFVVV6SE000",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t1\t1\tEUR\t20240229\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tB\t\t"
+            }
+        },
+        {
+            "name": "frame bad amount",
+            "code": "0803K0007Q54J2IF92SVF52E3HH4UFB9RGDU5IMN891PCI0VDTI2N8ATF2EU7OG04ITIJFQRCIIOMNL72P04VVVQUCQG0",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "amount",
+                "message": "The PAY by square field [amount] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame long amount",
+            "code": "0803O0002G80317C8B6H328AGQ9Q5450FSGUKNKDB3OK807HEF4PGFV31AQ9NU5VRC6OJGS0ETCMF7SJS1C07VVVE340000",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "amount",
+                "message": "The PAY by square field [amount] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame bad iban",
+            "code": "0803G000CIKDB3PGFRRS6QPDMG37NP22PELOCGUVBOBDTJNPIVRG078RHLLTHO1AFV2NAMA8TSSOKKVVVVO1B200",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "iban",
+                "message": "The PAY by square field [iban] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame bad flag",
+            "code": "0803G000DSR4RA163IGQK5NAPQE49A91SJIQL8KSSPRGCCJBU15JUBV41GML996OEO0F38GHLA1B19J7VVVVOMFC00",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "standingOrderExt",
+                "message": "The PAY by square field [standingOrderExt] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame standing without ext",
+            "code": "0803G00086NSTP9L92OR1F8UP6CM1U88LBA2RH9EDIFRMBLNBRS27SCST09KLJGGLCG9RRHIBRG67OM3FPFVUHJHG000",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "standingOrderExt",
+                "message": "The PAY by square field [standingOrderExt] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame standing ext",
+            "code": "0804I0000E5IQHQKTC21UGLNT0NU0D98J8HMJQSMRDAC9F6J0VT3HSL29HM0RSOLV2FP9E82KF70SPMD1CG5AJLVJ7N6ISF3CKM2CBCVAE1FT0BD80",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t2\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t1\t\t4095\tB\t20271231\t0\tB\t\t"
+            }
+        },
+        {
+            "name": "frame standing bad periodicity",
+            "code": "0803Q00056613PUG9C84SH3ATQ7P1BAM7POQFLUI2O4LRPBNLM6MBK85F0I47O16D9RV5628GB63GOR9KMO85JHVVKBIT00",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "periodicity",
+                "message": "The PAY by square field [periodicity] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame debit ext",
+            "code": "0805A000744LNHCG9C84SHNHQO5HS3LJ3R1Q3OJF1UM628QO0GKSBQNQSDV8UQNJACPAR7QC13I6TTI171ACI5U0VQPKCSJSV1FRBKUN6UMPG6BJSCRG0H6MJVVTFDO000",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t4\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t1\t1\t0\t1\t2\tref\tm\tc\tk\t5\t20281231\tB\t\t"
+            }
+        },
+        {
+            "name": "frame debit bad scheme",
+            "code": "08046000DI6COHUG9C4VRFS08CC6A6262H3RH6TCEBFFRS1T3QR6MA5T90C4K3I2HHJ2DOR83HH7ASGSJT70PQM5VV3HTC00",
+            "error": {
+                "reason": "bysquare_value",
+                "field": "directDebitScheme",
+                "message": "The PAY by square field [directDebitScheme] holds an invalid value."
+            }
+        },
+        {
+            "name": "frame v1.0 without beneficiary",
+            "code": "000380007E151VKIP2PQKBN5PVOMHUV78Q90LPGF64CMN8VAUDTCP16KFQ8Q7L3DLIBUCJ7EJ7VVVV6PR000",
+            "ok": {
+                "version": "1.0.0",
+                "serialized": "\t1\t1\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0"
+            }
+        },
+        {
+            "name": "frame v1.0 blank beneficiary",
+            "code": "0003G000BIQSF9BG9BRS6QPE1P7R85O1KINGLM2CTH9O995MC2A0FNMFVCQBGA132PG1CTJD1Q8CD2VVVVI27800",
+            "ok": {
+                "version": "1.0.0",
+                "serialized": "\t1\t1\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0"
+            }
+        },
+        {
+            "name": "frame v1.0 named beneficiary",
+            "code": "0003O000DA2O90JAP2Q0KDANR8HATU0HL8JQ1DUCQ0IQL7OQ64FH73D1ME433282EKL9A2V51B3VNVFK5V7PB7VVVSIH2000",
+            "ok": {
+                "version": "1.1.0",
+                "serialized": "\t1\t1\t1\tEUR\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tNamed\t\t"
+            }
+        },
+        {
+            "name": "frame currency only",
+            "code": "0803E000A45SIHN09BRQ6V1IE9UAT1ADGBRDJJSS6G5G1RQ3MA1LISUR2H936F7NTGK1T5B4NKBH24Q7VVVV5AA800",
+            "ok": {
+                "version": "1.2.0",
+                "serialized": "\t1\t1\t\tCZK\t\t\t\t\t\t\t1\tSK9611000000002918599669\t\t0\t0\tB\t\t"
+            }
+        },
+        {
+            "name": "frame invalid utf8",
+            "code": "0803I0003O64DH7VD4AHIBC619G2H8PVDOABV1IC9OODBQ8T51T4KEOFM173INFD3EE94ABMJ0I1SVDUV7VVDTGA00",
+            "error": {
+                "reason": "bysquare_fields",
+                "field": null,
+                "message": "The PAY by square data has the wrong number of fields for its version."
+            }
+        }
+    ]
+}

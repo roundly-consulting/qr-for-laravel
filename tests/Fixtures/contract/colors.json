@@ -1,0 +1,172 @@
+{
+    "cases": [
+        {
+            "input": "#000",
+            "normalized": "#000"
+        },
+        {
+            "input": "#FFF",
+            "normalized": "#fff"
+        },
+        {
+            "input": "#abcd",
+            "normalized": "#abcd"
+        },
+        {
+            "input": "#A1B2C3",
+            "normalized": "#a1b2c3"
+        },
+        {
+            "input": "#a1b2c3d4",
+            "normalized": "#a1b2c3d4"
+        },
+        {
+            "input": "#12345",
+            "normalized": null
+        },
+        {
+            "input": "#1234567",
+            "normalized": null
+        },
+        {
+            "input": "#ggg",
+            "normalized": null
+        },
+        {
+            "input": "000000",
+            "normalized": null
+        },
+        {
+            "input": " #ABC ",
+            "normalized": "#abc"
+        },
+        {
+            "input": "\t#abc\n",
+            "normalized": "#abc"
+        },
+        {
+            "input": "red",
+            "normalized": "red"
+        },
+        {
+            "input": "RED",
+            "normalized": "red"
+        },
+        {
+            "input": "RebeccaPurple",
+            "normalized": "rebeccapurple"
+        },
+        {
+            "input": "notacolor",
+            "normalized": null
+        },
+        {
+            "input": "transparent",
+            "normalized": "none"
+        },
+        {
+            "input": "NONE",
+            "normalized": "none"
+        },
+        {
+            "input": "currentcolor",
+            "normalized": "currentColor"
+        },
+        {
+            "input": "CurrentColor",
+            "normalized": "currentColor"
+        },
+        {
+            "input": "inherit",
+            "normalized": null
+        },
+        {
+            "input": "rgb(1,2,3)",
+            "normalized": "rgb(1,2,3)"
+        },
+        {
+            "input": "RGB( 255 , 0 , 10 )",
+            "normalized": "rgb(255,0,10)"
+        },
+        {
+            "input": "rgb(1.5,2%,3)",
+            "normalized": "rgb(1.5,2%,3)"
+        },
+        {
+            "input": "rgb(1000,2,3)",
+            "normalized": null
+        },
+        {
+            "input": "rgba(1,2,3,0.5)",
+            "normalized": "rgba(1,2,3,0.5)"
+        },
+        {
+            "input": "rgba(1,2,3,.5)",
+            "normalized": "rgba(1,2,3,.5)"
+        },
+        {
+            "input": "rgba(1,2,3,50%)",
+            "normalized": "rgba(1,2,3,50%)"
+        },
+        {
+            "input": "rgba(1,2,3)",
+            "normalized": null
+        },
+        {
+            "input": "rgb(1,2)",
+            "normalized": null
+        },
+        {
+            "input": "rgb(1 2 3)",
+            "normalized": null
+        },
+        {
+            "input": "rgb(-1,2,3)",
+            "normalized": null
+        },
+        {
+            "input": "url(#x)",
+            "normalized": null
+        },
+        {
+            "input": "var(--x)",
+            "normalized": null
+        },
+        {
+            "input": "expression(x)",
+            "normalized": null
+        },
+        {
+            "input": "#abc\"",
+            "normalized": null
+        },
+        {
+            "input": "red;",
+            "normalized": null
+        },
+        {
+            "input": "",
+            "normalized": null
+        },
+        {
+            "input": " ",
+            "normalized": null
+        },
+        {
+            "input": "rgb(1,\n2,3)",
+            "normalized": "rgb(1,2,3)"
+        },
+        {
+            "input": "rgba(1,2,3,1.)",
+            "normalized": null
+        },
+        {
+            "input": "rgb(1,2,3)\n",
+            "normalized": "rgb(1,2,3)"
+        },
+        {
+            "input": "#abc\n",
+            "normalized": "#abc"
+        }
+    ]
+}

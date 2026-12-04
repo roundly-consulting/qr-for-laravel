@@ -1,0 +1,2534 @@
+{
+    "cases": [
+        {
+            "name": "reference text",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a4248424c444548485858580a4672616e7a204d75737465726dc3a46e6e0a444537313131303232303333303132333435363738390a45555231322e330a474444530a0a526563686e756e6720323032362f3432"
+            }
+        },
+        {
+            "name": "reference text",
+            "setting": "001",
+            "ok": {
+                "payload": "4243440a3030310a310a5343540a4248424c444548485858580a4672616e7a204d75737465726dc3a46e6e0a444537313131303232303333303132333435363738390a45555231322e330a474444530a0a526563686e756e6720323032362f3432"
+            }
+        },
+        {
+            "name": "reference text",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a4248424c444548485858580a4672616e7a204d75737465726de46e6e0a444537313131303232303333303132333435363738390a45555231322e330a474444530a0a526563686e756e6720323032362f3432"
+            }
+        },
+        {
+            "name": "reference text",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a4248424c444548485858580a4672616e7a204d75737465726de46e6e0a444537313131303232303333303132333435363738390a45555231322e330a474444530a0a526563686e756e6720323032362f3432"
+            }
+        },
+        {
+            "name": "reference text",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-5 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference text",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-7 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference text",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a4248424c444548485858580a4672616e7a204d75737465726de46e6e0a444537313131303232303333303132333435363738390a45555231322e330a474444530a0a526563686e756e6720323032362f3432"
+            }
+        },
+        {
+            "name": "reference text",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "rf reference",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e61204e6f76c3a16b6f76c3a10a534b393631313030303030303030323931383539393636390a455552302e39390a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "rf reference",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "rf reference",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a0a4a616e61204e6f76e16b6f76e10a534b393631313030303030303030323931383539393636390a455552302e39390a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "rf reference",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0a4a616e61204e6f76e16b6f76e10a534b393631313030303030303030323931383539393636390a455552302e39390a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "rf reference",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-5 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "rf reference",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-7 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "rf reference",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a0a4a616e61204e6f76e16b6f76e10a534b393631313030303030303030323931383539393636390a455552302e39390a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "rf reference",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "structured reference",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a494e562d323032362f3432"
+            }
+        },
+        {
+            "name": "structured reference",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "structured reference",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a494e562d323032362f3432"
+            }
+        },
+        {
+            "name": "structured reference",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a494e562d323032362f3432"
+            }
+        },
+        {
+            "name": "structured reference",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a494e562d323032362f3432"
+            }
+        },
+        {
+            "name": "structured reference",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a494e562d323032362f3432"
+            }
+        },
+        {
+            "name": "structured reference",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a494e562d323032362f3432"
+            }
+        },
+        {
+            "name": "structured reference",
+            "setting": "strict",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a494e562d323032362f3432"
+            }
+        },
+        {
+            "name": "creditor reference object",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "creditor reference object",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "creditor reference object",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "creditor reference object",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "creditor reference object",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "creditor reference object",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "creditor reference object",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "creditor reference object",
+            "setting": "strict",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "information only",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a0a0a5468616e6b7321"
+            }
+        },
+        {
+            "name": "information only",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "information only",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a0a0a5468616e6b7321"
+            }
+        },
+        {
+            "name": "information only",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a0a0a5468616e6b7321"
+            }
+        },
+        {
+            "name": "information only",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a0a0a5468616e6b7321"
+            }
+        },
+        {
+            "name": "information only",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a0a0a5468616e6b7321"
+            }
+        },
+        {
+            "name": "information only",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a0a0a5468616e6b7321"
+            }
+        },
+        {
+            "name": "information only",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a54415452534b42580a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "001",
+            "ok": {
+                "payload": "4243440a3030310a310a5343540a54415452534b42580a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a54415452534b42580a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a54415452534b42580a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a54415452534b42580a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a54415452534b42580a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a54415452534b42580a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "no amount",
+            "setting": "strict",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a54415452534b42580a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "max amount",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523939393939393939392e3939"
+            }
+        },
+        {
+            "name": "max amount",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "max amount",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523939393939393939392e3939"
+            }
+        },
+        {
+            "name": "max amount",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523939393939393939392e3939"
+            }
+        },
+        {
+            "name": "max amount",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523939393939393939392e3939"
+            }
+        },
+        {
+            "name": "max amount",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523939393939393939392e3939"
+            }
+        },
+        {
+            "name": "max amount",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523939393939393939392e3939"
+            }
+        },
+        {
+            "name": "max amount",
+            "setting": "strict",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523939393939393939392e3939"
+            }
+        },
+        {
+            "name": "too large amount",
+            "setting": "default",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "too large amount",
+            "setting": "001",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "too large amount",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "too large amount",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "too large amount",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "too large amount",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "too large amount",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "too large amount",
+            "setting": "strict",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "zero amount",
+            "setting": "default",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "zero amount",
+            "setting": "001",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "zero amount",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "zero amount",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "zero amount",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "zero amount",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "zero amount",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "zero amount",
+            "setting": "strict",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "czk amount",
+            "setting": "default",
+            "error": {
+                "reason": "currency_not_eur",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] must be in euro.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "czk amount",
+            "setting": "001",
+            "error": {
+                "reason": "currency_not_eur",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] must be in euro.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "czk amount",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "currency_not_eur",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] must be in euro.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "czk amount",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "currency_not_eur",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] must be in euro.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "czk amount",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "currency_not_eur",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] must be in euro.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "czk amount",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "currency_not_eur",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] must be in euro.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "czk amount",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "currency_not_eur",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] must be in euro.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "czk amount",
+            "setting": "strict",
+            "error": {
+                "reason": "currency_not_eur",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] must be in euro.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "whole amount",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523530"
+            }
+        },
+        {
+            "name": "whole amount",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "whole amount",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523530"
+            }
+        },
+        {
+            "name": "whole amount",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523530"
+            }
+        },
+        {
+            "name": "whole amount",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523530"
+            }
+        },
+        {
+            "name": "whole amount",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523530"
+            }
+        },
+        {
+            "name": "whole amount",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523530"
+            }
+        },
+        {
+            "name": "whole amount",
+            "setting": "strict",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a4555523530"
+            }
+        },
+        {
+            "name": "normalised text",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e6520446f650a534b393631313030303030303030323931383539393636390a0a0a0a506179206e6fe1ba8365"
+            }
+        },
+        {
+            "name": "normalised text",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "normalised text",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] contains characters that ISO-8859-1 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "normalised text",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] contains characters that ISO-8859-2 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "normalised text",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] contains characters that ISO-8859-5 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "normalised text",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] contains characters that ISO-8859-7 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "normalised text",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] contains characters that ISO-8859-15 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "normalised text",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "decomposed",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4ec3a17a6f760a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "decomposed",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "decomposed",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a0a4ee17a6f760a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "decomposed",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0a4ee17a6f760a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "decomposed",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-5 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "decomposed",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-7 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "decomposed",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a0a4ee17a6f760a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "decomposed",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long name",
+            "setting": "default",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long name",
+            "setting": "001",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long name",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long name",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long name",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long name",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long name",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long name",
+            "setting": "strict",
+            "error": {
+                "reason": "too_long",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "max name",
+            "setting": "default",
+            "error": {
+                "reason": "payload_too_long",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is 605 bytes; the limit is 331.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "max name",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "max name",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-1 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "max name",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0abebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebe0a534b393631313030303030303030323931383539393636390a0a0a0abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb0ab5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5"
+            }
+        },
+        {
+            "name": "max name",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-5 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "max name",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-7 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "max name",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] contains characters that ISO-8859-15 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "max name",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long text",
+            "setting": "default",
+            "error": {
+                "reason": "too_long",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] exceeds the maximum length of 140.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long text",
+            "setting": "001",
+            "error": {
+                "reason": "too_long",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] exceeds the maximum length of 140.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long text",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "too_long",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] exceeds the maximum length of 140.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long text",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "too_long",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] exceeds the maximum length of 140.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long text",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "too_long",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] exceeds the maximum length of 140.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long text",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "too_long",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] exceeds the maximum length of 140.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long text",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "too_long",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] exceeds the maximum length of 140.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long text",
+            "setting": "strict",
+            "error": {
+                "reason": "too_long",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] exceeds the maximum length of 140.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long information",
+            "setting": "default",
+            "error": {
+                "reason": "too_long",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long information",
+            "setting": "001",
+            "error": {
+                "reason": "too_long",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long information",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "too_long",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long information",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "too_long",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long information",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "too_long",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long information",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "too_long",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long information",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "too_long",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long information",
+            "setting": "strict",
+            "error": {
+                "reason": "too_long",
+                "field": "information",
+                "message": "Invalid EPC payload: [information] exceeds the maximum length of 70.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long reference",
+            "setting": "default",
+            "error": {
+                "reason": "too_long",
+                "field": "reference",
+                "message": "Invalid EPC payload: [reference] exceeds the maximum length of 35.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long reference",
+            "setting": "001",
+            "error": {
+                "reason": "too_long",
+                "field": "reference",
+                "message": "Invalid EPC payload: [reference] exceeds the maximum length of 35.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long reference",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "too_long",
+                "field": "reference",
+                "message": "Invalid EPC payload: [reference] exceeds the maximum length of 35.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long reference",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "too_long",
+                "field": "reference",
+                "message": "Invalid EPC payload: [reference] exceeds the maximum length of 35.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long reference",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "too_long",
+                "field": "reference",
+                "message": "Invalid EPC payload: [reference] exceeds the maximum length of 35.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long reference",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "too_long",
+                "field": "reference",
+                "message": "Invalid EPC payload: [reference] exceeds the maximum length of 35.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long reference",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "too_long",
+                "field": "reference",
+                "message": "Invalid EPC payload: [reference] exceeds the maximum length of 35.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long reference",
+            "setting": "strict",
+            "error": {
+                "reason": "too_long",
+                "field": "reference",
+                "message": "Invalid EPC payload: [reference] exceeds the maximum length of 35.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad rf",
+            "setting": "default",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "name": "bad rf",
+            "setting": "001",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "name": "bad rf",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "name": "bad rf",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "name": "bad rf",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "name": "bad rf",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "name": "bad rf",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "name": "bad rf",
+            "setting": "strict",
+            "error": {
+                "reason": "creditor_reference_checksum",
+                "field": "reference",
+                "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "Creditor reference"
+            }
+        },
+        {
+            "name": "reference and text",
+            "setting": "default",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference and text",
+            "setting": "001",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference and text",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference and text",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference and text",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference and text",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference and text",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "reference and text",
+            "setting": "strict",
+            "error": {
+                "reason": "mutually_exclusive",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "empty name",
+            "setting": "default",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "empty name",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "empty name",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "empty name",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "empty name",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "empty name",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "empty name",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "empty name",
+            "setting": "strict",
+            "error": {
+                "reason": "required",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad purpose",
+            "setting": "default",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad purpose",
+            "setting": "001",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad purpose",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad purpose",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad purpose",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad purpose",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad purpose",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad purpose",
+            "setting": "strict",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long purpose",
+            "setting": "default",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long purpose",
+            "setting": "001",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long purpose",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long purpose",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long purpose",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long purpose",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long purpose",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "long purpose",
+            "setting": "strict",
+            "error": {
+                "reason": "invalid_format",
+                "field": "purpose",
+                "message": "Invalid EPC payload: [purpose] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad iban",
+            "setting": "default",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "name": "bad iban",
+            "setting": "001",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "name": "bad iban",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "name": "bad iban",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "name": "bad iban",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "name": "bad iban",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "name": "bad iban",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "name": "bad iban",
+            "setting": "strict",
+            "error": {
+                "reason": "iban_checksum",
+                "field": "iban",
+                "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+                "payloadType": "IBAN"
+            }
+        },
+        {
+            "name": "bad bic",
+            "setting": "default",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "name": "bad bic",
+            "setting": "001",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "name": "bad bic",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "name": "bad bic",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "name": "bad bic",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "name": "bad bic",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "name": "bad bic",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "name": "bad bic",
+            "setting": "strict",
+            "error": {
+                "reason": "bic_country",
+                "field": "bic",
+                "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+                "payloadType": "BIC"
+            }
+        },
+        {
+            "name": "blank bic",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "blank bic",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "blank bic",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "blank bic",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "blank bic",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "blank bic",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "blank bic",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "blank bic",
+            "setting": "strict",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "non eea",
+            "setting": "default",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "non eea",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "non eea",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "non eea",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "non eea",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "non eea",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "non eea",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "non eea",
+            "setting": "strict",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "non eea bic",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a5542535743485a483830410a4a616e610a434839333030373632303131363233383532393537"
+            }
+        },
+        {
+            "name": "non eea bic",
+            "setting": "001",
+            "ok": {
+                "payload": "4243440a3030310a310a5343540a5542535743485a483830410a4a616e610a434839333030373632303131363233383532393537"
+            }
+        },
+        {
+            "name": "non eea bic",
+            "setting": "iso-8859-1",
+            "ok": {
+                "payload": "4243440a3030320a320a5343540a5542535743485a483830410a4a616e610a434839333030373632303131363233383532393537"
+            }
+        },
+        {
+            "name": "non eea bic",
+            "setting": "iso-8859-2",
+            "ok": {
+                "payload": "4243440a3030320a330a5343540a5542535743485a483830410a4a616e610a434839333030373632303131363233383532393537"
+            }
+        },
+        {
+            "name": "non eea bic",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a5542535743485a483830410a4a616e610a434839333030373632303131363233383532393537"
+            }
+        },
+        {
+            "name": "non eea bic",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a5542535743485a483830410a4a616e610a434839333030373632303131363233383532393537"
+            }
+        },
+        {
+            "name": "non eea bic",
+            "setting": "iso-8859-15",
+            "ok": {
+                "payload": "4243440a3030320a380a5343540a5542535743485a483830410a4a616e610a434839333030373632303131363233383532393537"
+            }
+        },
+        {
+            "name": "non eea bic",
+            "setting": "strict",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a5542535743485a483830410a4a616e610a434839333030373632303131363233383532393537"
+            }
+        },
+        {
+            "name": "greek",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0ace95cebbceadcebdceb720cea0ceb1cf80ceb1ceb4cebfcf80cebfcf8dcebbcebfcf850a475231363031313031323530303030303030303132333030363935"
+            }
+        },
+        {
+            "name": "greek",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "greek",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-1 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "greek",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-2 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "greek",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-5 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "greek",
+            "setting": "iso-8859-7",
+            "ok": {
+                "payload": "4243440a3030320a360a5343540a0ac5ebddede720d0e1f0e1e4eff0effdebeff50a475231363031313031323530303030303030303132333030363935"
+            }
+        },
+        {
+            "name": "greek",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-15 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "greek",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "cyrillic",
+            "setting": "default",
+            "ok": {
+                "payload": "4243440a3030320a310a5343540a0ad098d0b2d0b0d0bd20d09fd0b5d182d180d0bed0b20a42473830424e42473936363131303230333435363738"
+            }
+        },
+        {
+            "name": "cyrillic",
+            "setting": "001",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "cyrillic",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-1 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "cyrillic",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-2 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "cyrillic",
+            "setting": "iso-8859-5",
+            "ok": {
+                "payload": "4243440a3030320a350a5343540a0ab8d2d0dd20bfd5e2e0ded20a42473830424e42473936363131303230333435363738"
+            }
+        },
+        {
+            "name": "cyrillic",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-7 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "cyrillic",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-15 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "cyrillic",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "payload too long",
+            "setting": "default",
+            "error": {
+                "reason": "payload_too_long",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is 624 bytes; the limit is 331.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "payload too long",
+            "setting": "001",
+            "error": {
+                "reason": "payload_too_long",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is 624 bytes; the limit is 331.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "payload too long",
+            "setting": "iso-8859-1",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-1 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "payload too long",
+            "setting": "iso-8859-2",
+            "error": {
+                "reason": "payload_too_long",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is 344 bytes; the limit is 331.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "payload too long",
+            "setting": "iso-8859-5",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-5 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "payload too long",
+            "setting": "iso-8859-7",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that ISO-8859-7 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "payload too long",
+            "setting": "iso-8859-15",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "text",
+                "message": "Invalid EPC payload: [text] contains characters that ISO-8859-15 cannot represent.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "payload too long",
+            "setting": "strict",
+            "error": {
+                "reason": "unrepresentable",
+                "field": "name",
+                "message": "Invalid EPC payload: [name] contains characters that the SEPA Latin character set cannot represent.",
+                "payloadType": "EPC"
+            }
+        }
+    ],
+    "parsed": [
+        {
+            "name": "v1",
+            "input": "4243440a3030310a310a5343540a4248424c444548485858580a4672616e7a204d75737465726dc3a46e6e0a444537313131303232303333303132333435363738390a45555231322e330a474444530a52463138353339303037353437303334",
+            "ok": {
+                "name": "Franz Mustermänn",
+                "iban": "DE71110220330123456789",
+                "bic": "BHBLDEHHXXX",
+                "amount": "1230",
+                "purpose": "GDDS",
+                "reference": "RF18539007547034",
+                "creditorReference": "RF18539007547034",
+                "text": null,
+                "information": null,
+                "version": "001",
+                "charset": "utf-8",
+                "roundTrip": "4243440a3030310a310a5343540a4248424c444548485858580a4672616e7a204d75737465726dc3a46e6e0a444537313131303232303333303132333435363738390a45555231322e330a474444530a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "v2 latin1",
+            "input": "4243440a3030320a320a5343540a0a4672616ee76f6973204427416c7361636520532e412e0a4652313432303034313031303035303530303031334d30323630360a45555231322e330a0a0a436c69656e743a4d61726965204c6f75697365204c61204c756e65",
+            "ok": {
+                "name": "François D'Alsace S.A.",
+                "iban": "FR1420041010050500013M02606",
+                "bic": null,
+                "amount": "1230",
+                "purpose": null,
+                "reference": null,
+                "creditorReference": null,
+                "text": "Client:Marie Louise La Lune",
+                "information": null,
+                "version": "002",
+                "charset": "iso-8859-1",
+                "roundTrip": "4243440a3030320a320a5343540a0a4672616ee76f6973204427416c7361636520532e412e0a4652313432303034313031303035303530303031334d30323630360a45555231322e330a0a0a436c69656e743a4d61726965204c6f75697365204c61204c756e65"
+            }
+        },
+        {
+            "name": "crlf",
+            "input": "4243440d0a3030320d0a310d0a5343540d0a0d0a4a616e610d0a534b393631313030303030303030323931383539393636390d0a455552312e35",
+            "ok": {
+                "name": "Jana",
+                "iban": "SK9611000000002918599669",
+                "bic": null,
+                "amount": "150",
+                "purpose": null,
+                "reference": null,
+                "creditorReference": null,
+                "text": null,
+                "information": null,
+                "version": "002",
+                "charset": "utf-8",
+                "roundTrip": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a455552312e35"
+            }
+        },
+        {
+            "name": "trailing lf",
+            "input": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a",
+            "ok": {
+                "name": "Jana",
+                "iban": "SK9611000000002918599669",
+                "bic": null,
+                "amount": null,
+                "purpose": null,
+                "reference": null,
+                "creditorReference": null,
+                "text": null,
+                "information": null,
+                "version": "002",
+                "charset": "utf-8",
+                "roundTrip": "4243440a3030320a310a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "twelve trailing lf",
+            "input": "4243440a3030320a310a5343540a54415452534b42580a4a616e610a534b393631313030303030303030323931383539393636390a455552310a474444530a0a546578740a496e666f0a",
+            "ok": {
+                "name": "Jana",
+                "iban": "SK9611000000002918599669",
+                "bic": "TATRSKBX",
+                "amount": "100",
+                "purpose": "GDDS",
+                "reference": null,
+                "creditorReference": null,
+                "text": "Text",
+                "information": "Info",
+                "version": "002",
+                "charset": "utf-8",
+                "roundTrip": "4243440a3030320a310a5343540a54415452534b42580a4a616e610a534b393631313030303030303030323931383539393636390a455552310a474444530a0a546578740a496e666f"
+            }
+        },
+        {
+            "name": "latin2",
+            "input": "4243440a3030320a330a5343540a0aae6f66696120a9bb6173746ee10a534b39363131303030303030303032393138353939363639",
+            "ok": {
+                "name": "Žofia Šťastná",
+                "iban": "SK9611000000002918599669",
+                "bic": null,
+                "amount": null,
+                "purpose": null,
+                "reference": null,
+                "creditorReference": null,
+                "text": null,
+                "information": null,
+                "version": "002",
+                "charset": "iso-8859-2",
+                "roundTrip": "4243440a3030320a330a5343540a0aae6f66696120a9bb6173746ee10a534b39363131303030303030303032393138353939363639"
+            }
+        },
+        {
+            "name": "rf",
+            "input": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a455552302e30310a0a52463138353339303037353437303334",
+            "ok": {
+                "name": "Jana",
+                "iban": "SK9611000000002918599669",
+                "bic": null,
+                "amount": "1",
+                "purpose": null,
+                "reference": "RF18539007547034",
+                "creditorReference": "RF18539007547034",
+                "text": null,
+                "information": null,
+                "version": "002",
+                "charset": "utf-8",
+                "roundTrip": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a455552302e30310a0a52463138353339303037353437303334"
+            }
+        },
+        {
+            "name": "six lines",
+            "input": "4243440a3030320a310a5343540a0a4a616e61",
+            "error": {
+                "reason": "invalid_format",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "thirteen lines",
+            "input": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a0a0a0a0a0a78",
+            "error": {
+                "reason": "invalid_format",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad service",
+            "input": "4243430a3030320a310a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639",
+            "error": {
+                "reason": "invalid_format",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad identification",
+            "input": "4243440a3030320a310a5343580a0a4a616e610a534b39363131303030303030303032393138353939363639",
+            "error": {
+                "reason": "invalid_format",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad version",
+            "input": "4243440a3030330a310a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639",
+            "error": {
+                "reason": "invalid_format",
+                "field": "version",
+                "message": "Invalid EPC payload: [version] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad charset",
+            "input": "4243440a3030320a390a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639",
+            "error": {
+                "reason": "invalid_format",
+                "field": "charset",
+                "message": "Invalid EPC payload: [charset] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "charset text",
+            "input": "4243440a3030320a30310a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639",
+            "error": {
+                "reason": "invalid_format",
+                "field": "charset",
+                "message": "Invalid EPC payload: [charset] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "invalid utf8",
+            "input": "4243440a3030320a310a5343540a0a4ae16e610a534b39363131303030303030303032393138353939363639",
+            "error": {
+                "reason": "invalid_format",
+                "field": "charset",
+                "message": "Invalid EPC payload: [charset] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "bad amount",
+            "input": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a455552312e323334",
+            "error": {
+                "reason": "invalid_format",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "amount comma",
+            "input": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a455552312c3530",
+            "error": {
+                "reason": "invalid_format",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "amount usd",
+            "input": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a55534431",
+            "error": {
+                "reason": "invalid_format",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "amount huge",
+            "input": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a45555231323334353637383930",
+            "error": {
+                "reason": "invalid_format",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is not in a valid format.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "amount zero",
+            "input": "4243440a3030320a310a5343540a0a4a616e610a534b393631313030303030303030323931383539393636390a45555230",
+            "error": {
+                "reason": "out_of_range",
+                "field": "amount",
+                "message": "Invalid EPC payload: [amount] is out of range.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "too long",
+            "input": "4243440a3030320a310a5343540a0a61616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161",
+            "error": {
+                "reason": "payload_too_long",
+                "field": "payload",
+                "message": "Invalid EPC payload: [payload] is 355 bytes; the limit is 331.",
+                "payloadType": "EPC"
+            }
+        },
+        {
+            "name": "missing bic 001",
+            "input": "4243440a3030310a310a5343540a0a4a616e610a534b39363131303030303030303032393138353939363639",
+            "error": {
+                "reason": "required",
+                "field": "bic",
+                "message": "Invalid EPC payload: [bic] is required.",
+                "payloadType": "EPC"
+            }
+        }
+    ]
+}

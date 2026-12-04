@@ -1,0 +1,433 @@
+{
+    "cases": [
+        {
+            "name": "versionRange",
+            "reason": "version_range",
+            "field": "version",
+            "message": "Invalid version range 0-41: expected 1 <= min <= max <= 40.",
+            "en": "The QR code version range is invalid.",
+            "sk": "Rozsah verzií QR kódu je neplatný."
+        },
+        {
+            "name": "mask",
+            "reason": "mask",
+            "field": "mask",
+            "message": "Invalid mask 9: expected 0-7 or null for automatic selection.",
+            "en": "The QR code mask must be between 0 and 7.",
+            "sk": "Maska QR kódu musí byť od 0 do 7."
+        },
+        {
+            "name": "size",
+            "reason": "size",
+            "field": "size",
+            "message": "Invalid size 0: expected 1-8192 pixels or null for a responsive symbol.",
+            "en": "The QR code size must be between 1 and 8192 pixels.",
+            "sk": "Veľkosť QR kódu musí byť od 1 do 8192 pixelov."
+        },
+        {
+            "name": "margin",
+            "reason": "margin",
+            "field": "margin",
+            "message": "Invalid margin -1: expected 0-64 modules.",
+            "en": "The QR code margin must be between 0 and 64 modules.",
+            "sk": "Okraj QR kódu musí mať od 0 do 64 modulov."
+        },
+        {
+            "name": "radius",
+            "reason": "radius",
+            "field": "radius",
+            "message": "Invalid module radius 0.1235: expected 0 < radius <= 0.5.",
+            "en": "The module radius must be greater than 0 and at most 0.5.",
+            "sk": "Polomer zaoblenia modulu musí byť väčší ako 0 a najviac 0,5."
+        },
+        {
+            "name": "radius zero",
+            "reason": "radius",
+            "field": "radius",
+            "message": "Invalid module radius 0: expected 0 < radius <= 0.5.",
+            "en": "The module radius must be greater than 0 and at most 0.5.",
+            "sk": "Polomer zaoblenia modulu musí byť väčší ako 0 a najviac 0,5."
+        },
+        {
+            "name": "radius large",
+            "reason": "radius",
+            "field": "radius",
+            "message": "Invalid module radius 1.5: expected 0 < radius <= 0.5.",
+            "en": "The module radius must be greater than 0 and at most 0.5.",
+            "sk": "Polomer zaoblenia modulu musí byť väčší ako 0 a najviac 0,5."
+        },
+        {
+            "name": "attribute",
+            "reason": "attribute",
+            "field": "attribute",
+            "message": "An SVG/img attribute name is not on the allow-list (class, style, id, data-*, aria-*).",
+            "en": "This attribute is not allowed on a QR code.",
+            "sk": "Tento atribút nie je pri QR kóde povolený."
+        },
+        {
+            "name": "errorCorrection",
+            "reason": "error_correction",
+            "field": "errorCorrection",
+            "message": "Invalid error correction level: expected one of L, M, Q, H.",
+            "en": "The error correction level must be L, M, Q or H.",
+            "sk": "Úroveň korekcie chýb musí byť L, M, Q alebo H."
+        },
+        {
+            "name": "lockedByPayload",
+            "reason": "locked_by_payload",
+            "field": "eci",
+            "message": "The [eci] option is fixed by the PayBySquare payload specification and cannot be overridden.",
+            "en": "The eci option is fixed by this content type.",
+            "sk": "Možnosť eci je pevne určená týmto typom obsahu."
+        },
+        {
+            "name": "outOfBounds",
+            "reason": "out_of_bounds",
+            "field": "module",
+            "message": "Module (-1, 30) is outside the 21x21 matrix.",
+            "en": "The module is outside the QR code.",
+            "sk": "Modul leží mimo QR kódu."
+        },
+        {
+            "name": "eci",
+            "reason": "eci",
+            "field": "eci",
+            "message": "Invalid ECI designator 1000000: expected 0-999999.",
+            "en": "The ECI designator must be between 0 and 999999.",
+            "sk": "Identifikátor ECI musí byť od 0 do 999999."
+        },
+        {
+            "name": "renderAs",
+            "reason": "render_as",
+            "field": "as",
+            "message": "Invalid render mode: expected \"svg\" or \"img\".",
+            "en": "A QR code can be rendered as \"svg\" or \"img\".",
+            "sk": "QR kód je možné vykresliť ako „svg“ alebo „img“."
+        },
+        {
+            "name": "color",
+            "reason": "color",
+            "field": "finderColor",
+            "message": "Invalid colour for [finderColor]: expected #rgb, #rgba, #rrggbb, #rrggbbaa, rgb()/rgba(), a CSS named colour, transparent or currentColor.",
+            "en": "The finderColor color is not allowed.",
+            "sk": "Farba finderColor nie je povolená."
+        },
+        {
+            "name": "required",
+            "reason": "required",
+            "field": "ssid",
+            "message": "Invalid Wifi payload: [ssid] is required.",
+            "payloadType": "Wifi",
+            "en": "The ssid field is required.",
+            "sk": "Pole ssid je povinné."
+        },
+        {
+            "name": "tooLong",
+            "reason": "too_long",
+            "field": "name",
+            "message": "Invalid EPC payload: [name] exceeds the maximum length of 70.",
+            "payloadType": "EPC",
+            "en": "The name field is too long.",
+            "sk": "Pole name je príliš dlhé."
+        },
+        {
+            "name": "tooShort",
+            "reason": "too_short",
+            "field": "password",
+            "message": "Invalid Wifi payload: [password] is shorter than the minimum length of 8.",
+            "payloadType": "Wifi",
+            "en": "The password field is too short.",
+            "sk": "Pole password je príliš krátke."
+        },
+        {
+            "name": "invalidFormat",
+            "reason": "invalid_format",
+            "field": "url",
+            "message": "Invalid Url payload: [url] is not in a valid format.",
+            "payloadType": "Url",
+            "en": "The url field is invalid.",
+            "sk": "Pole url je neplatné."
+        },
+        {
+            "name": "outOfRange",
+            "reason": "out_of_range",
+            "field": "latitude",
+            "message": "Invalid Geo payload: [latitude] is out of range.",
+            "payloadType": "Geo",
+            "en": "The latitude field is out of range.",
+            "sk": "Pole latitude je mimo povoleného rozsahu."
+        },
+        {
+            "name": "unsupportedScheme",
+            "reason": "unsupported_scheme",
+            "field": "url",
+            "message": "Invalid Url payload: [url] uses a scheme that is not allowed.",
+            "payloadType": "Url",
+            "en": "The url field uses a link type that is not allowed.",
+            "sk": "Pole url používa typ odkazu, ktorý nie je povolený."
+        },
+        {
+            "name": "mutuallyExclusive",
+            "reason": "mutually_exclusive",
+            "field": "text",
+            "message": "Invalid EPC payload: [text] cannot be combined with [reference].",
+            "payloadType": "EPC",
+            "en": "The text field cannot be combined with another field.",
+            "sk": "Pole text nie je možné kombinovať s iným poľom."
+        },
+        {
+            "name": "unsupportedInVersion",
+            "reason": "unsupported_in_version",
+            "field": "beneficiary",
+            "message": "Invalid PAY by square payload: [beneficiary] is not supported by version 1.0.0.",
+            "payloadType": "PAY by square",
+            "en": "The beneficiary field is not supported by this version of the standard.",
+            "sk": "Pole beneficiary táto verzia štandardu nepodporuje."
+        },
+        {
+            "name": "unrepresentable",
+            "reason": "unrepresentable",
+            "field": "name",
+            "message": "Invalid EPC payload: [name] contains characters that ISO-8859-1 cannot represent.",
+            "payloadType": "EPC",
+            "en": "The name field contains characters the character set cannot represent.",
+            "sk": "Pole name obsahuje znaky, ktoré v danej znakovej sade nie je možné zapísať."
+        },
+        {
+            "name": "ibanFormat",
+            "reason": "iban_format",
+            "field": "iban",
+            "message": "Invalid IBAN payload: [iban] does not have the structure of an IBAN.",
+            "payloadType": "IBAN",
+            "en": "The IBAN is not valid.",
+            "sk": "IBAN nie je platný."
+        },
+        {
+            "name": "ibanCountry",
+            "reason": "iban_country",
+            "field": "iban",
+            "message": "Invalid IBAN payload: [iban] uses a country code without an IBAN format.",
+            "payloadType": "IBAN",
+            "en": "The IBAN country is not supported.",
+            "sk": "IBAN pochádza z krajiny, ktorá nie je podporovaná."
+        },
+        {
+            "name": "ibanLength",
+            "reason": "iban_length",
+            "field": "iban",
+            "message": "Invalid IBAN payload: [iban] has the wrong length for its country.",
+            "payloadType": "IBAN",
+            "en": "The IBAN has the wrong length for its country.",
+            "sk": "IBAN má nesprávnu dĺžku pre svoju krajinu."
+        },
+        {
+            "name": "ibanChecksum",
+            "reason": "iban_checksum",
+            "field": "iban",
+            "message": "Invalid IBAN payload: [iban] fails the ISO 7064 MOD 97-10 check.",
+            "payloadType": "IBAN",
+            "en": "The IBAN check digits are wrong.",
+            "sk": "IBAN má nesprávne kontrolné číslice."
+        },
+        {
+            "name": "bicFormat",
+            "reason": "bic_format",
+            "field": "bic",
+            "message": "Invalid BIC payload: [bic] is not an ISO 9362 BIC (8 or 11 characters).",
+            "payloadType": "BIC",
+            "en": "The BIC is not valid.",
+            "sk": "BIC nie je platný."
+        },
+        {
+            "name": "bicCountry",
+            "reason": "bic_country",
+            "field": "bic",
+            "message": "Invalid BIC payload: [bic] contains an unknown country code.",
+            "payloadType": "BIC",
+            "en": "The BIC contains an unknown country code.",
+            "sk": "BIC obsahuje neznámy kód krajiny."
+        },
+        {
+            "name": "rfFormat",
+            "reason": "creditor_reference_format",
+            "field": "reference",
+            "message": "Invalid Creditor reference payload: [reference] is not an ISO 11649 RF reference.",
+            "payloadType": "Creditor reference",
+            "en": "The creditor reference is not valid.",
+            "sk": "Referencia veriteľa nie je platná."
+        },
+        {
+            "name": "rfChecksum",
+            "reason": "creditor_reference_checksum",
+            "field": "reference",
+            "message": "Invalid Creditor reference payload: [reference] fails the ISO 7064 MOD 97-10 check.",
+            "payloadType": "Creditor reference",
+            "en": "The creditor reference check digits are wrong.",
+            "sk": "Referencia veriteľa má nesprávne kontrolné číslice."
+        },
+        {
+            "name": "notEuro",
+            "reason": "currency_not_eur",
+            "field": "amount",
+            "message": "Invalid EPC payload: [amount] must be in euro.",
+            "payloadType": "EPC",
+            "en": "The amount must be in euro.",
+            "sk": "Suma musí byť v eurách."
+        },
+        {
+            "name": "notIso",
+            "reason": "currency_not_iso",
+            "field": "currency",
+            "message": "Invalid PAY by square payload: [currency] must use an ISO 4217 currency.",
+            "payloadType": "PAY by square",
+            "en": "The currency is not supported for bank payments.",
+            "sk": "Táto mena nie je pri bankových platbách podporovaná."
+        },
+        {
+            "name": "mismatch",
+            "reason": "currency_mismatch",
+            "field": "directDebit.maxAmount",
+            "message": "Invalid PAY by square payload: [directDebit.maxAmount] must use the same currency as the payment.",
+            "payloadType": "PAY by square",
+            "en": "The directDebit.maxAmount must use the same currency as the payment.",
+            "sk": "Pole directDebit.maxAmount musí byť v rovnakej mene ako platba."
+        },
+        {
+            "name": "payloadTooLong",
+            "reason": "payload_too_long",
+            "field": "payload",
+            "message": "Invalid EPC payload: [payload] is 400 bytes; the limit is 331.",
+            "payloadType": "EPC",
+            "en": "The payment details are too long for a payment QR code.",
+            "sk": "Platobné údaje sú pre platobný QR kód príliš dlhé."
+        },
+        {
+            "name": "dataTooLong",
+            "reason": "data_too_long",
+            "field": null,
+            "message": "The data needs 1000 bits but versions 1-5 at error correction Q hold at most 800 bits.",
+            "en": "The content is too long to fit in a QR code.",
+            "sk": "Obsah je príliš dlhý, nezmestí sa do QR kódu."
+        },
+        {
+            "name": "inputTooLong",
+            "reason": "input_too_long",
+            "field": null,
+            "message": "The input is 8000 bytes long; no QR symbol holds more than 7089 characters.",
+            "en": "The content is too long to fit in a QR code.",
+            "sk": "Obsah je príliš dlhý, nezmestí sa do QR kódu."
+        },
+        {
+            "name": "unencodable",
+            "reason": "unencodable_character",
+            "field": "data",
+            "message": "The character at position 3 cannot be encoded in alphanumeric mode.",
+            "en": "The content contains a character the chosen mode cannot encode.",
+            "sk": "V obsahu je znak, ktorý zvolený režim nedokáže zakódovať."
+        },
+        {
+            "name": "config",
+            "reason": "invalid_config",
+            "field": "qr.svg.size",
+            "message": "Invalid QR configuration value for [qr.svg.size]: expected null or an integer between 1 and 8192.",
+            "en": "The QR code configuration is invalid.",
+            "sk": "Konfigurácia QR kódu je neplatná."
+        },
+        {
+            "name": "base32hex",
+            "reason": "bysquare_base32hex",
+            "field": null,
+            "message": "The PAY by square string is not valid base32hex.",
+            "en": "The PAY by square code is not valid.",
+            "sk": "Kód PAY by square nie je platný."
+        },
+        {
+            "name": "header",
+            "reason": "bysquare_header",
+            "field": null,
+            "message": "The PAY by square header does not describe a supported payment document.",
+            "en": "The PAY by square code is not a supported payment document.",
+            "sk": "Kód PAY by square neobsahuje podporovaný platobný doklad."
+        },
+        {
+            "name": "length",
+            "reason": "bysquare_length",
+            "field": null,
+            "message": "The PAY by square length field is inconsistent with the data.",
+            "en": "The PAY by square code is damaged.",
+            "sk": "Kód PAY by square je poškodený."
+        },
+        {
+            "name": "crc",
+            "reason": "bysquare_crc",
+            "field": null,
+            "message": "The PAY by square checksum does not match the data.",
+            "en": "The PAY by square code is damaged.",
+            "sk": "Kód PAY by square je poškodený."
+        },
+        {
+            "name": "fields",
+            "reason": "bysquare_fields",
+            "field": null,
+            "message": "The PAY by square data has the wrong number of fields for its version.",
+            "en": "The PAY by square code has an unexpected structure.",
+            "sk": "Kód PAY by square má neočakávanú štruktúru."
+        },
+        {
+            "name": "value",
+            "reason": "bysquare_value",
+            "field": "dueDate",
+            "message": "The PAY by square field [dueDate] holds an invalid value.",
+            "en": "The PAY by square code contains an invalid dueDate.",
+            "sk": "Kód PAY by square obsahuje neplatnú hodnotu poľa dueDate."
+        },
+        {
+            "name": "lzma",
+            "reason": "bysquare_lzma",
+            "field": null,
+            "message": "Corrupt LZMA stream: the input ends before the data.",
+            "en": "The PAY by square code is damaged.",
+            "sk": "Kód PAY by square je poškodený."
+        },
+        {
+            "name": "decodeSize",
+            "reason": "decode_size",
+            "field": null,
+            "message": "A 22-module matrix is not a QR Code Model 2 symbol size (21-177, step 4).",
+            "en": "The QR code has an invalid size.",
+            "sk": "QR kód má neplatnú veľkosť."
+        },
+        {
+            "name": "decodeFormat",
+            "reason": "decode_format",
+            "field": null,
+            "message": "Neither copy of the format information decodes to a valid BCH code word.",
+            "en": "The QR code format information is unreadable.",
+            "sk": "Informácie o formáte QR kódu sa nedajú prečítať."
+        },
+        {
+            "name": "decodeVersion",
+            "reason": "decode_version",
+            "field": null,
+            "message": "The version information does not match the symbol size.",
+            "en": "The QR code version information is unreadable.",
+            "sk": "Informácie o verzii QR kódu sa nedajú prečítať."
+        },
+        {
+            "name": "decodeErrorCorrection",
+            "reason": "decode_error_correction",
+            "field": null,
+            "message": "Block 3 has a non-zero Reed-Solomon syndrome.",
+            "en": "The QR code data is damaged beyond repair.",
+            "sk": "Údaje QR kódu sú poškodené tak, že ich nie je možné opraviť."
+        },
+        {
+            "name": "decodeSegment",
+            "reason": "decode_segment",
+            "field": null,
+            "message": "Malformed segment stream: unknown mode indicator.",
+            "en": "The QR code data is malformed.",
+            "sk": "Údaje QR kódu majú nesprávny formát."
+        }
+    ]
+}
