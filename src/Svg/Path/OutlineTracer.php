@@ -33,7 +33,7 @@ final class OutlineTracer
         $dark = static fn (int $x, int $y): bool => $x >= 0 && $y >= 0 && $x < $size && $y < $size
             && $rows[$y][$x] === '1' && ($exclude === null || ! $exclude($x, $y));
 
-        /** outgoing edge directions per vertex key (y · width + x) */
+        /** @var array<int, list<int>> $edges outgoing edge directions per vertex key (y · width + x) */
         $edges = [];
 
         for ($y = 0; $y < $size; $y++) {
