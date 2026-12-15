@@ -114,6 +114,13 @@ it('downloads with a safe attachment filename', function (): void {
         ->toBe('attachment; filename=.._faktura__1_.svg; filename*=utf-8\'\'.._fakt%C3%BAra%20_1_.svg');
 });
 
+it('downloads under the default ASCII fallback when nothing in the name transliterates', function (): void {
+    expect(sampleSvg()->download('日本')->headers->get('Content-Disposition'))
+        ->toBe("attachment; filename=qr-code.svg; filename*=utf-8''%E6%97%A5%E6%9C%AC")
+        ->and(sampleSvg()->download('😀')->headers->get('Content-Disposition'))
+        ->toBe("attachment; filename=qr-code.svg; filename*=utf-8''%F0%9F%98%80");
+});
+
 it('rejects an attribute name with a trailing newline', function (Closure $build): void {
     expect($build)->toThrow(InvalidOptionException::class);
 })->with([

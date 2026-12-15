@@ -6,6 +6,10 @@ All notable changes to `qr-for-laravel` are documented in this file. The format 
 
 ## Unreleased
 
+### Fixed
+
+- `download()` / `toResponse()` no longer throw for a file name with nothing to transliterate (such as `日本`): the ASCII `filename=` fallback is `qr-code.svg`, and `filename*` keeps the UTF-8 name.
+
 ## 2.0.0 - 2026-11-07
 
 ### Changed

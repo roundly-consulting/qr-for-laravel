@@ -485,7 +485,7 @@ final class ContractFixtures
         $svg = Qr::text('Download me')->svg();
         $downloads = [];
 
-        foreach (['qr-code.svg', 'invoice-42.svg', 'Faktúra 2026/42.svg', 'a"b\\c.svg', 'žluťoučký kůň.svg', '%41 50%.svg', 'spaces in name.svg', '漢字.svg', "tab\tname.svg"] as $filename) {
+        foreach (['qr-code.svg', 'invoice-42.svg', 'Faktúra 2026/42.svg', 'a"b\\c.svg', 'žluťoučký kůň.svg', '%41 50%.svg', 'spaces in name.svg', '漢字.svg', "tab\tname.svg", '日本', '😀'] as $filename) {
             $downloads[] = ['filename' => $filename, 'content-disposition' => $svg->download($filename)->headers->get('Content-Disposition')];
         }
 

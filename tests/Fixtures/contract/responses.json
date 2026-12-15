@@ -107,6 +107,14 @@
         {
             "filename": "tab\tname.svg",
             "content-disposition": "attachment; filename=tab_name.svg; filename*=utf-8''tab%09name.svg"
+        },
+        {
+            "filename": "日本",
+            "content-disposition": "attachment; filename=qr-code.svg; filename*=utf-8''%E6%97%A5%E6%9C%AC"
+        },
+        {
+            "filename": "😀",
+            "content-disposition": "attachment; filename=qr-code.svg; filename*=utf-8''%F0%9F%98%80"
         }
     ]
 }

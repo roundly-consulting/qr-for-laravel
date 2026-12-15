@@ -250,6 +250,12 @@ final class Svg implements Htmlable, Responsable, Stringable
 
         $filename = str_replace(['/', '\\', '"'], '_', $filename);
         $fallback = (string) preg_replace('/[^A-Za-z0-9._-]/', '_', Str::ascii($filename));
+
+        // Nothing transliterated (e.g. "日本"): the fallback must still be ASCII.
+        if ($fallback === '' && $filename !== '') {
+            $fallback = 'qr-code.svg';
+        }
+
         $response->headers->set('Content-Disposition', $response->headers->makeDisposition($disposition, $filename, $fallback));
         $response->headers->set('Cache-Control', $this->sensitivity->cacheControl(ConfigGuard::responseMaxAge(), ConfigGuard::responseImmutable()));
 
